@@ -1,0 +1,130 @@
+<!DOCTYPE html><html lang="ja"><head><meta charSet="utf-8"/><meta http-equiv="X-UA-Compatible" content="IE=edge"/><title>Configurable Dashboards · Aras Innovator Client Documentation</title><meta name="viewport" content="width=device-width"/><meta name="generator" content="Docusaurus"/><meta name="description" content="## Dashboards"/><meta name="docsearch:language" content="ja"/><meta property="og:title" content="Configurable Dashboards · Aras Innovator Client Documentation"/><meta property="og:type" content="website"/><meta property="og:url" content="https://www.aras.com..\..\..\../index.html"/><meta property="og:description" content="## Dashboards"/><meta property="og:image" content="https://www.aras.com..\..\..\../img/undraw_online.svg"/><meta name="twitter:card" content="summary"/><meta name="twitter:image" content="https://www.aras.com..\..\..\../img/undraw_tweetstorm.svg"/><link rel="shortcut icon" href="..\..\..\../img/favicon.ico"/><link rel="stylesheet" href="..\..\..\../css/code.css"/><script type="text/javascript" src="..\..\..\../js/lunr.min.js"></script><script type="text/javascript" src="..\..\..\../js/autocomplete.min.js"></script><script type="text/javascript" src="..\..\..\../js/search.js"></script><script src="..\..\..\../js/scrollSpy.js"></script><link rel="stylesheet" href="..\..\..\../css/main.css"/><script src="..\..\..\../js/codetabs.js"></script></head><body class="sideNavVisible separateOnPageNav"><div class="fixedHeaderContainer"><div class="headerWrapper wrapper"><header><a href="..\..\..\../ja"><img class="logo" src="..\..\..\../img/favicon.ico" alt="Aras Innovator Client Documentation"/></a><div class="navigationWrapper navigationSlider"><nav class="slidingNav"><ul class="nav-site nav-site-internal"><li class="siteNavGroupActive"><a href="..\..\..\../docs/ja/index.html" target="_self">Docs</a></li><span><li><a id="languages-menu" href="#"><img class="languages-icon" src="..\..\..\../img/language.svg" alt="Languages icon"/>日本語</a><div id="languages-dropdown" class="hide"><ul id="languages-dropdown-items"><li><a href="..\..\..\../docs/en/API/dashboards/dashboards.html">English</a></li></ul></div></li><script>
+        const languagesMenuItem = document.getElementById("languages-menu");
+        const languagesDropDown = document.getElementById("languages-dropdown");
+        languagesMenuItem.addEventListener("click", function(event) {
+          event.preventDefault();
+
+          if (languagesDropDown.className == "hide") {
+            languagesDropDown.className = "visible";
+          } else {
+            languagesDropDown.className = "hide";
+          }
+        });
+      </script></span></ul></nav></div></header></div></div><div class="navPusher"><div class="docMainWrapper wrapper"><div class="docsNavContainer" id="docsNav"><nav class="toc"><div class="toggleNav"><section class="navWrapper wrapper"><div class="navBreadcrumb wrapper"><div class="navToggle" id="navToggler"><div class="hamburger-menu"><div class="line1"></div><div class="line2"></div><div class="line3"></div></div></div><h2><i>›</i><span>Dashboards</span></h2><div class="tocToggler" id="tocToggler"><i class="icon-toc"></i></div></div><div class="navGroups"><div class="navGroup"><h3 class="navGroupCategoryTitle">Overview</h3><ul class=""><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/index.html">Getting started</a></li><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/general/developmentPrinciples.html">Development Principles</a></li><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/general/projectStructure.html">Project Structure</a></li></ul></div><div class="navGroup"><h3 class="navGroupCategoryTitle">API</h3><ul class=""><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/API/apiIndex.html">API Overview</a></li><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/API/globalPropertiesEvents.html">Properties Event Model</a></li><div class="navGroup subNavGroup"><h4 class="navGroupSubcategoryTitle">CUI</h4><ul><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/API/cui/cuiLayout.html">Layout</a></li><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/API/cui/cuiControls.html">Controls</a></li><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/API/cui/cuiToolbar.html">Toolbar</a></li><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/API/cui/cuiGrid.html">Grid &amp; Plugins</a></li><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/API/cui/cuiContextMenu.html">Context Menu</a></li><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/API/cui/cuiToc.html">TOC</a></li></ul></div><div class="navGroup subNavGroup"><h4 class="navGroupSubcategoryTitle">Components</h4><ul><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/API/components/grid.html">Grid Component</a></li><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/API/components/toolbar.html">Toolbar Component</a></li><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/API/components/menu.html">Menu Component</a></li></ul></div><div class="navGroup subNavGroup"><h4 class="navGroupSubcategoryTitle">Dashboards</h4><ul><li class="navListItem navListItemActive"><a class="navItem" href="..\..\..\../docs/ja/API/dashboards/dashboards.html">Configurable Dashboards</a></li></ul></div></ul></div><div class="navGroup"><h3 class="navGroupCategoryTitle">Deprecated</h3><ul class=""><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/deprecated/deprecatedNamespaces.html">Namespaces</a></li><div class="navGroup subNavGroup"><h4 class="navGroupSubcategoryTitle">Aras.Client.Controls.Public</h4><ul><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/deprecated/Aras.Client.Controls.Public/Aras.Client.Controls.Public.Cell.html">Cell</a></li><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/deprecated/Aras.Client.Controls.Public/Aras.Client.Controls.Public.GridContainer.html">GridContainer</a></li><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/deprecated/Aras.Client.Controls.Public/Aras.Client.Controls.Public.HtmlEditor.html">HtmlEditor</a></li><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/deprecated/Aras.Client.Controls.Public/Aras.Client.Controls.Public.TreeGridContainer.html">TreeGridContainer</a></li><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/deprecated/Aras.Client.Controls.Public/Aras.Client.Controls.Public.ToolbarItem.html">ToolbarItem</a></li><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/deprecated/Aras.Client.Controls.Public/Aras.Client.Controls.Public.Toolbar.html">Toolbar</a></li><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/deprecated/Aras.Client.Controls.Public/Aras.Client.Controls.Public.Vault.html">Vault</a></li><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/deprecated/Aras.Client.Controls.Public/Aras.Client.Controls.Public.Utils.html">Utils</a></li></ul></div><div class="navGroup subNavGroup"><h4 class="navGroupSubcategoryTitle">Aras.Modules.CMF.Public</h4><ul><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/deprecated/Aras.Modules.CMF.Public/Aras.Modules.CMF.Public.CmfStyle.html">CmfStyle</a></li><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/deprecated/Aras.Modules.CMF.Public/Aras.Modules.CMF.Public.ComputeMethodResultBuilder.html">ComputeMethodResultBuilder</a></li><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/deprecated/Aras.Modules.CMF.Public/Aras.Modules.CMF.Public.Element.html">Element</a></li><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/deprecated/Aras.Modules.CMF.Public/Aras.Modules.CMF.Public.Factory.html">Factory</a></li><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/deprecated/Aras.Modules.CMF.Public/Aras.Modules.CMF.Public.PropertyItem.html">PropertyItem</a></li><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/deprecated/Aras.Modules.CMF.Public/Aras.Modules.CMF.Public.Tree.html">Tree</a></li><li class="navListItem"><a class="navItem" href="..\..\..\../docs/ja/deprecated/Aras.Modules.CMF.Public/Aras.Modules.CMF.Public.MappingModel.html">MappingModel</a></li></ul></div></ul></div></div></section></div><script>
+            var coll = document.getElementsByClassName('collapsible');
+            var checkActiveCategory = true;
+            for (var i = 0; i < coll.length; i++) {
+              var links = coll[i].nextElementSibling.getElementsByTagName('*');
+              if (checkActiveCategory){
+                for (var j = 0; j < links.length; j++) {
+                  if (links[j].classList.contains('navListItemActive')){
+                    coll[i].nextElementSibling.classList.toggle('hide');
+                    coll[i].childNodes[1].classList.toggle('rotate');
+                    checkActiveCategory = false;
+                    break;
+                  }
+                }
+              }
+
+              coll[i].addEventListener('click', function() {
+                var arrow = this.childNodes[1];
+                arrow.classList.toggle('rotate');
+                var content = this.nextElementSibling;
+                content.classList.toggle('hide');
+              });
+            }
+
+            document.addEventListener('DOMContentLoaded', function() {
+              createToggler('#navToggler', '#docsNav', 'docsSliderActive');
+              createToggler('#tocToggler', 'body', 'tocActive');
+
+              var headings = document.querySelector('.toc-headings');
+              headings && headings.addEventListener('click', function(event) {
+                var el = event.target;
+                while(el !== headings){
+                  if (el.tagName === 'A') {
+                    document.body.classList.remove('tocActive');
+                    break;
+                  } else{
+                    el = el.parentNode;
+                  }
+                }
+              }, false);
+
+              function createToggler(togglerSelector, targetSelector, className) {
+                var toggler = document.querySelector(togglerSelector);
+                var target = document.querySelector(targetSelector);
+
+                if (!toggler) {
+                  return;
+                }
+
+                toggler.onclick = function(event) {
+                  event.preventDefault();
+
+                  target.classList.toggle(className);
+                };
+              }
+            });
+        </script></nav></div><div class="container mainContainer docsContainer"><div class="wrapper"><div class="post"><header class="postHeader"><h1 id="__docusaurus" class="postHeaderTitle">Configurable Dashboards</h1></header><article><div><span><h2><a class="anchor" aria-hidden="true" id="dashboards"></a><a href="#dashboards" aria-hidden="true" class="hash-link"><svg class="hash-link-icon" aria-hidden="true" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Dashboards</h2>
+<p>Dashboard is a special <a href="..\..\..\../docs/ja/API/cui/cuiLayout.html">CUI Layout</a> that renders widgets based on an item of type cui_Dashboard. Widgets are also a custom <a href="..\..\..\../docs/ja/API/cui/cuiLayout.html">CUI Layouts</a> that use Dashboard Widget relationship to get the widget type and dynamic properties that should affect the content of the widget.</p>
+<h2><a class="anchor" aria-hidden="true" id="widgets"></a><a href="#widgets" aria-hidden="true" class="hash-link"><svg class="hash-link-icon" aria-hidden="true" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Widgets</h2>
+<p>Widgets use the <a href="..\..\..\../docs/ja/API/cui/cuiLayout.html">CUI Layout</a> to render content. This content will only be initialized if all the required properties defined in the Widget Template are set for the widget.</p>
+<p>Widget layouts will be completely reinitialized if any of the Widget Template Properties are changed using the Dashboard Settings Dialog. Otherwise, patching will be applied to the widget's layout.</p>
+<p>Widget Layouts accept the <code>widget_data</code> property as <a href="..\..\..\../docs/ja/API/cui/cuiLayout.html">CUI Layout</a> options. The <code>widget_data</code> property is an object that contains the key-value pairs of widget template properties, where key is the name of the property and value is the current value or default value of that property.</p>
+<p>An example <code>widget_data</code> property for a widget based on a predefined Grid Widget Template:</p>
+<pre><code class="hljs css language-js">
+    {
+        <span class="hljs-attr">item_type_id</span>: <span class="hljs-string">'4F1AC04A2B484F3ABA4E20DB63808A88'</span>,
+        <span class="hljs-attr">page_size</span>: <span class="hljs-string">'20'</span>,
+        <span class="hljs-attr">max_results</span>: <span class="hljs-string">'100'</span>
+    }
+</code></pre>
+<h2><a class="anchor" aria-hidden="true" id="adding-a-new-widget-type"></a><a href="#adding-a-new-widget-type" aria-hidden="true" class="hash-link"><svg class="hash-link-icon" aria-hidden="true" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Adding a new widget type</h2>
+<ol>
+<li><h4><a class="anchor" aria-hidden="true" id="adding-a-new-widget-type-to-the-list"></a><a href="#adding-a-new-widget-type-to-the-list" aria-hidden="true" class="hash-link"><svg class="hash-link-icon" aria-hidden="true" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Adding a new widget type to the list</h4>
+<p>There is an item of type List called <strong>Dashboard Widget Types.</strong> It should contain a list of available types of widgets that can be handled by the client code.</p></li>
+<li><h4><a class="anchor" aria-hidden="true" id="adding-a-layout-associated-with-a-new-widget-type"></a><a href="#adding-a-layout-associated-with-a-new-widget-type" aria-hidden="true" class="hash-link"><svg class="hash-link-icon" aria-hidden="true" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Adding a layout associated with a new widget type</h4>
+<p>The key-value map containing the widget type to <a href="..\..\..\../docs/ja/API/cui/cuiLayout.html">CUI Layout</a> mapping is located in <code>Modules/dashboard/DashboardWidgetLayouts.ts</code>.</p>
+<p>A new layout constructor should be added to this map:</p>
+<pre><code class="hljs css language-js">
+<span class="hljs-keyword">const</span> widgetLayoutConstructors = {
+ <span class="hljs-attr">NewLayout</span>: NewCuiLayout,
+ <span class="hljs-attr">Grid</span>: DashboardGridCuiLayout,
+ <span class="hljs-attr">TreeGrid</span>: DashboardTreeGridCuiLayout
+} <span class="hljs-keyword">as</span> <span class="hljs-keyword">const</span>;
+</code></pre></li>
+<li><h4><a class="anchor" aria-hidden="true" id="defining-widget-content"></a><a href="#defining-widget-content" aria-hidden="true" class="hash-link"><svg class="hash-link-icon" aria-hidden="true" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Defining widget content</h4>
+<p>Because widgets are custom <a href="..\..\..\../docs/ja/API/cui/cuiLayout.html">CUI Layouts</a>, they can render controls based on cui_WindowSection, which can be loaded by specifying cui_Location for the layout.</p>
+<p>The content of a Grid widget uses <code>Modules/dashboard/DashboardGridCuiLayout.ts</code> layout, which renders <a href="..\..\..\../docs/ja/API/cui/cuiGrid.html">Grid</a> and Pagination components based on <a href="..\..\..\../docs/ja/API/cui/cuiControls.html">CUI Controls</a>. The <code>DashboardGridCuiLayout</code> also uses the <code>widget_data</code> property of a widget to get dynamic properties to generate content based on them.
+For example, it uses the <code>itemTypeId</code> value of the wdiget_data property to load only items of the specified ItemType.</p>
+<p>If there are no <a href="..\..\..\../docs/ja/API/cui/cuiControls.html">CUI Controls</a> for the custom widget, they can be manually created in the layout and added to the DOM content node:</p>
+<pre><code class="hljs css language-tsx"><span class="hljs-keyword">import</span> { bind } from <span class="hljs-symbol">'hyperhtm</span>l';
+<span class="hljs-keyword">import</span> { <span class="hljs-type">CuiLayout</span> } from <span class="hljs-symbol">'cu</span>i';
+
+export <span class="hljs-keyword">default</span> <span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">NewCuiLayout</span> <span class="hljs-keyword">extends</span> <span class="hljs-title">CuiLayout</span> </span>{
+ declare options: <span class="hljs-type">CuiLayout</span>[<span class="hljs-symbol">'option</span>s'] &amp; {
+     image_src: string;
+ };
+
+ async init() {
+     const { image_src } = <span class="hljs-keyword">this</span>.options;
+     bind(<span class="hljs-keyword">this</span>.dom)`&lt;image src=<span class="hljs-string">"${image_src}"</span> &gt;`;
+ }
+}
+</code></pre>
+<blockquote>
+<p>Using frames as widget content is not recommended for performance reasons.</p>
+</blockquote></li>
+<li><h4><a class="anchor" aria-hidden="true" id="refreshing-widget-сontent-optional"></a><a href="#refreshing-widget-сontent-optional" aria-hidden="true" class="hash-link"><svg class="hash-link-icon" aria-hidden="true" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Refreshing widget сontent (optional)</h4>
+<p>Widget layouts can have an optional <code>refreshData</code> method that should describe the behavior of the layout when the refresh button is clicked. It may contain code that reloads the data and then rerenders the content:</p>
+<pre><code class="hljs css language-tsx">
+export <span class="hljs-keyword">default</span> <span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">NewCuiLayout</span> <span class="hljs-keyword">extends</span> <span class="hljs-title">CuiLayout</span> </span>{
+ ...
+ refreshData() {
+     <span class="hljs-comment">// Code that loads data and changes state as needed</span>
+ }
+}
+</code></pre></li>
+</ol>
+</span></div></article></div><div class="docs-prevnext"><a class="docs-prev button" href="..\..\..\../docs/ja/API/components/menu.html"><span class="arrow-prev">← </span><span>Previous</span></a><a class="docs-next button" href="..\..\..\../docs/ja/deprecated/deprecatedNamespaces.html"><span>Next</span><span class="arrow-next"> →</span></a></div></div></div><nav class="onPageNav"><ul class="toc-headings"><li><a href="#dashboards">Dashboards</a></li><li><a href="#widgets">Widgets</a></li><li><a href="#adding-a-new-widget-type">Adding a new widget type</a></li></ul></nav></div><footer class="nav-footer" id="footer"><section class="sitemap"><a href="..\..\..\../index.html" class="nav-home"><img src="..\..\..\../img/favicon.ico" alt="Aras Innovator Client Documentation" width="66" height="58"/></a></section><section class="copyright">© 2000-2022 Aras Corporation. All rights reserved.</section></footer></div></body></html>

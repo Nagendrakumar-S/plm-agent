@@ -1,0 +1,659 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HelpTOC>
+
+  <HelpTOCNode Id="a450ea8f-e80f-4350-a856-62b501cdae85" Title="Namespaces" Url="html/R_Project_Innovator-_NET-API-Reference.htm">
+    <HelpTOCNode Id="07640b59-ff31-41f7-933a-72ba431227a8" Title="Aras.IOM" Url="html/N_Aras_IOM.htm">
+      <HelpTOCNode Title="FetchFileMode Enumeration" Url="html/T_Aras_IOM_FetchFileMode.htm" />
+      <HelpTOCNode Id="5bafc67e-6d1d-4185-ac84-c1a5bf43f0fe" Title="HttpConnectionParameters Structure" Url="html/T_Aras_IOM_HttpConnectionParameters.htm">
+        <HelpTOCNode Title="HttpConnectionParameters Methods" Url="html/Methods_T_Aras_IOM_HttpConnectionParameters.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="99711c31-23b6-4a84-954b-5949b098f4bd" Title="HttpServerConnection Class" Url="html/T_Aras_IOM_HttpServerConnection.htm">
+        <HelpTOCNode Id="e05bf6f4-90f7-47cc-8d5e-2920bd6db521" Title="HttpServerConnection Properties" Url="html/Properties_T_Aras_IOM_HttpServerConnection.htm">
+          <HelpTOCNode Title="AutoReloginOnSessionError Property " Url="html/P_Aras_IOM_HttpServerConnection_AutoReloginOnSessionError.htm" />
+          <HelpTOCNode Title="Compression Property " Url="html/P_Aras_IOM_HttpServerConnection_Compression.htm" />
+          <HelpTOCNode Title="ReadWriteTimeout Property " Url="html/P_Aras_IOM_HttpServerConnection_ReadWriteTimeout.htm" />
+          <HelpTOCNode Title="Timeout Property " Url="html/P_Aras_IOM_HttpServerConnection_Timeout.htm" />
+        </HelpTOCNode>
+        <HelpTOCNode Id="44749228-80d9-4b4c-9315-ab5b06b352e7" Title="HttpServerConnection Methods" Url="html/Methods_T_Aras_IOM_HttpServerConnection.htm">
+          <HelpTOCNode Title="CallAction Method " Url="html/M_Aras_IOM_HttpServerConnection_CallAction.htm" />
+          <HelpTOCNode Title="GetDatabaseName Method " Url="html/M_Aras_IOM_HttpServerConnection_GetDatabaseName.htm" />
+          <HelpTOCNode Title="GetDatabases Method " Url="html/M_Aras_IOM_HttpServerConnection_GetDatabases.htm" />
+          <HelpTOCNode Id="b351d8e9-78e7-488f-8fc3-6e5ac47fa552" Title="getFileUrl Method " Url="html/Overload_Aras_IOM_HttpServerConnection_getFileUrl.htm">
+            <HelpTOCNode Title="getFileUrl Method (String, UrlType)" Url="html/M_Aras_IOM_HttpServerConnection_getFileUrl.htm" />
+            <HelpTOCNode Title="getFileUrl Method (String, UrlType, VaultUrlType)" Url="html/M_Aras_IOM_HttpServerConnection_getFileUrl_1.htm" />
+          </HelpTOCNode>
+          <HelpTOCNode Id="585bdc2b-6f2b-4815-92b8-2491abd14978" Title="getFileUrls Method " Url="html/Overload_Aras_IOM_HttpServerConnection_getFileUrls.htm">
+            <HelpTOCNode Title="getFileUrls Method (ArrayList, UrlType)" Url="html/M_Aras_IOM_HttpServerConnection_getFileUrls.htm" />
+            <HelpTOCNode Title="getFileUrls Method (ArrayList, UrlType, VaultUrlType)" Url="html/M_Aras_IOM_HttpServerConnection_getFileUrls_1.htm" />
+          </HelpTOCNode>
+          <HelpTOCNode Id="598f5182-4466-4e3f-8687-1fee8e4d7875" Title="GetLicenseInfo Method " Url="html/Overload_Aras_IOM_HttpServerConnection_GetLicenseInfo.htm">
+            <HelpTOCNode Title="GetLicenseInfo Method (String, String)" Url="html/M_Aras_IOM_HttpServerConnection_GetLicenseInfo.htm" />
+          </HelpTOCNode>
+          <HelpTOCNode Title="getUserID Method " Url="html/M_Aras_IOM_HttpServerConnection_getUserID.htm" />
+          <HelpTOCNode Title="Login Method " Url="html/M_Aras_IOM_HttpServerConnection_Login.htm" />
+          <HelpTOCNode Id="f438d493-0245-4a62-8350-8cb855fec738" Title="Logout Method " Url="html/Overload_Aras_IOM_HttpServerConnection_Logout.htm">
+            <HelpTOCNode Title="Logout Method " Url="html/M_Aras_IOM_HttpServerConnection_Logout.htm" />
+            <HelpTOCNode Title="Logout Method (Boolean)" Url="html/M_Aras_IOM_HttpServerConnection_Logout_1.htm" />
+          </HelpTOCNode>
+          <HelpTOCNode Title="UsingParameters Method " Url="html/M_Aras_IOM_HttpServerConnection_UsingParameters.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="e8d3fde1-fdf9-4ff6-b299-afca7831598a" Title="I18NSessionContext Class" Url="html/T_Aras_IOM_I18NSessionContext.htm">
+        <HelpTOCNode Id="ee6eec1a-9019-4256-adc6-1a016ca425ac" Title="I18NSessionContext Methods" Url="html/Methods_T_Aras_IOM_I18NSessionContext.htm">
+          <HelpTOCNode Title="ConvertFromNeutral Method " Url="html/M_Aras_IOM_I18NSessionContext_ConvertFromNeutral.htm" />
+          <HelpTOCNode Title="ConvertNeutralToUtcDateTime Method " Url="html/M_Aras_IOM_I18NSessionContext_ConvertNeutralToUtcDateTime.htm" />
+          <HelpTOCNode Title="ConvertToNeutral Method " Url="html/M_Aras_IOM_I18NSessionContext_ConvertToNeutral.htm" />
+          <HelpTOCNode Title="ConvertUtcDateTimeToNeutral Method " Url="html/M_Aras_IOM_I18NSessionContext_ConvertUtcDateTimeToNeutral.htm" />
+          <HelpTOCNode Title="GetCorporateToLocalOffset Method " Url="html/M_Aras_IOM_I18NSessionContext_GetCorporateToLocalOffset.htm" />
+          <HelpTOCNode Title="GetDefaultLanguageCode Method " Url="html/M_Aras_IOM_I18NSessionContext_GetDefaultLanguageCode.htm" />
+          <HelpTOCNode Title="GetDefaultLanguageSuffix Method " Url="html/M_Aras_IOM_I18NSessionContext_GetDefaultLanguageSuffix.htm" />
+          <HelpTOCNode Title="GetLanguageCode Method " Url="html/M_Aras_IOM_I18NSessionContext_GetLanguageCode.htm" />
+          <HelpTOCNode Title="GetLanguageSuffix Method " Url="html/M_Aras_IOM_I18NSessionContext_GetLanguageSuffix.htm" />
+          <HelpTOCNode Title="GetLocale Method " Url="html/M_Aras_IOM_I18NSessionContext_GetLocale.htm" />
+          <HelpTOCNode Title="GetTimeZone Method " Url="html/M_Aras_IOM_I18NSessionContext_GetTimeZone.htm" />
+          <HelpTOCNode Title="GetUIDatePattern Method " Url="html/M_Aras_IOM_I18NSessionContext_GetUIDatePattern.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="92b6ec65-2f23-4841-a454-3d443b212433" Title="Innovator Class" Url="html/T_Aras_IOM_Innovator.htm">
+        <HelpTOCNode Title="Innovator Constructor " Url="html/M_Aras_IOM_Innovator__ctor.htm" />
+        <HelpTOCNode Id="275b9c6c-5ea6-470a-a607-ce66d6f6764b" Title="Innovator Methods" Url="html/Methods_T_Aras_IOM_Innovator.htm">
+          <HelpTOCNode Title="applyAML Method " Url="html/M_Aras_IOM_Innovator_applyAML.htm" />
+          <HelpTOCNode Title="applyMethod Method " Url="html/M_Aras_IOM_Innovator_applyMethod.htm" />
+          <HelpTOCNode Title="applySQL Method " Url="html/M_Aras_IOM_Innovator_applySQL.htm" />
+          <HelpTOCNode Title="applySQLWithParameters Method " Url="html/M_Aras_IOM_Innovator_applySQLWithParameters.htm" />
+          <HelpTOCNode Title="calcMD5 Method " Url="html/M_Aras_IOM_Innovator_calcMD5.htm" />
+          <HelpTOCNode Title="ConsumeLicense Method " Url="html/M_Aras_IOM_Innovator_ConsumeLicense.htm" />
+          <HelpTOCNode Title="getAssignedActivities Method " Url="html/M_Aras_IOM_Innovator_getAssignedActivities.htm" />
+          <HelpTOCNode Title="getConnection Method " Url="html/M_Aras_IOM_Innovator_getConnection.htm" />
+          <HelpTOCNode Id="98fe11b9-f9b3-4c27-af89-5e77a2145619" Title="getFileUrl Method " Url="html/Overload_Aras_IOM_Innovator_getFileUrl.htm">
+            <HelpTOCNode Title="getFileUrl Method (String, UrlType)" Url="html/M_Aras_IOM_Innovator_getFileUrl.htm" />
+            <HelpTOCNode Title="getFileUrl Method (String, UrlType, VaultUrlType)" Url="html/M_Aras_IOM_Innovator_getFileUrl_1.htm" />
+          </HelpTOCNode>
+          <HelpTOCNode Id="13db82b5-1c5f-43a8-a314-a1760faf859f" Title="getFileUrls Method " Url="html/Overload_Aras_IOM_Innovator_getFileUrls.htm">
+            <HelpTOCNode Title="getFileUrls Method (ArrayList, UrlType)" Url="html/M_Aras_IOM_Innovator_getFileUrls.htm" />
+            <HelpTOCNode Title="getFileUrls Method (ArrayList, UrlType, VaultUrlType)" Url="html/M_Aras_IOM_Innovator_getFileUrls_1.htm" />
+          </HelpTOCNode>
+          <HelpTOCNode Title="getI18NSessionContext Method " Url="html/M_Aras_IOM_Innovator_getI18NSessionContext.htm" />
+          <HelpTOCNode Title="getItemById Method " Url="html/M_Aras_IOM_Innovator_getItemById.htm" />
+          <HelpTOCNode Title="getItemByKeyedName Method " Url="html/M_Aras_IOM_Innovator_getItemByKeyedName.htm" />
+          <HelpTOCNode Title="getItemInDom Method " Url="html/M_Aras_IOM_Innovator_getItemInDom.htm" />
+          <HelpTOCNode Title="getNewID Method " Url="html/M_Aras_IOM_Innovator_getNewID.htm" />
+          <HelpTOCNode Title="getNextSequence Method " Url="html/M_Aras_IOM_Innovator_getNextSequence.htm" />
+          <HelpTOCNode Title="getUserAliases Method " Url="html/M_Aras_IOM_Innovator_getUserAliases.htm" />
+          <HelpTOCNode Title="getUserID Method " Url="html/M_Aras_IOM_Innovator_getUserID.htm" />
+          <HelpTOCNode Title="newError Method " Url="html/M_Aras_IOM_Innovator_newError.htm" />
+          <HelpTOCNode Id="c46f00f5-dd41-4137-a00b-81f0d51c3913" Title="newItem Method " Url="html/Overload_Aras_IOM_Innovator_newItem.htm">
+            <HelpTOCNode Title="newItem Method " Url="html/M_Aras_IOM_Innovator_newItem.htm" />
+            <HelpTOCNode Title="newItem Method (String)" Url="html/M_Aras_IOM_Innovator_newItem_1.htm" />
+            <HelpTOCNode Title="newItem Method (String, String)" Url="html/M_Aras_IOM_Innovator_newItem_2.htm" />
+          </HelpTOCNode>
+          <HelpTOCNode Title="newResult Method " Url="html/M_Aras_IOM_Innovator_newResult.htm" />
+          <HelpTOCNode Title="newXMLDocument Method " Url="html/M_Aras_IOM_Innovator_newXMLDocument.htm" />
+          <HelpTOCNode Title="ScalcMD5 Method " Url="html/M_Aras_IOM_Innovator_ScalcMD5.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="597bea60-10e6-4b4a-bdb2-cea7e8f128c7" Title="IomFactory Class" Url="html/T_Aras_IOM_IomFactory.htm">
+        <HelpTOCNode Id="b6bc048e-e775-401d-9245-cfac01e70af2" Title="IomFactory Methods" Url="html/Methods_T_Aras_IOM_IomFactory.htm">
+          <HelpTOCNode Id="010b835f-fefe-4308-9fdb-bdf9888523a1" Title="CreateCheckinManager Method " Url="html/Overload_Aras_IOM_IomFactory_CreateCheckinManager.htm">
+            <HelpTOCNode Title="CreateCheckinManager Method (Item)" Url="html/M_Aras_IOM_IomFactory_CreateCheckinManager.htm" />
+            <HelpTOCNode Title="CreateCheckinManager Method (Item, CheckinManagerFlags)" Url="html/M_Aras_IOM_IomFactory_CreateCheckinManager_1.htm" />
+          </HelpTOCNode>
+          <HelpTOCNode Id="9f36f453-9c31-40c3-a8d5-997313b8bdef" Title="CreateCheckoutManager Method " Url="html/Overload_Aras_IOM_IomFactory_CreateCheckoutManager.htm">
+            <HelpTOCNode Title="CreateCheckoutManager Method (Item)" Url="html/M_Aras_IOM_IomFactory_CreateCheckoutManager.htm" />
+            <HelpTOCNode Title="CreateCheckoutManager Method (Item, CheckoutManagerFlags)" Url="html/M_Aras_IOM_IomFactory_CreateCheckoutManager_1.htm" />
+          </HelpTOCNode>
+          <HelpTOCNode Id="703fc808-7f03-41c6-a00b-0bb86a0b9421" Title="CreateHttpServerConnection Method " Url="html/Overload_Aras_IOM_IomFactory_CreateHttpServerConnection.htm">
+            <HelpTOCNode Title="CreateHttpServerConnection Method (String)" Url="html/M_Aras_IOM_IomFactory_CreateHttpServerConnection.htm" />
+            <HelpTOCNode Title="CreateHttpServerConnection Method (String, ITokenProvider, ProtocolType)" Url="html/M_Aras_IOM_IomFactory_CreateHttpServerConnection_1.htm" />
+            <HelpTOCNode Title="CreateHttpServerConnection Method (String, String, ITokenProvider)" Url="html/M_Aras_IOM_IomFactory_CreateHttpServerConnection_2.htm" />
+            <HelpTOCNode Title="CreateHttpServerConnection Method (String, String, ITokenProvider, ProtocolType)" Url="html/M_Aras_IOM_IomFactory_CreateHttpServerConnection_3.htm" />
+            <HelpTOCNode Title="CreateHttpServerConnection Method (String, String, String, String)" Url="html/M_Aras_IOM_IomFactory_CreateHttpServerConnection_4.htm" />
+          </HelpTOCNode>
+          <HelpTOCNode Title="CreateInnovator Method " Url="html/M_Aras_IOM_IomFactory_CreateInnovator.htm" />
+          <HelpTOCNode Title="CreateMultiParentConfigurationBuilder Method " Url="html/M_Aras_IOM_IomFactory_CreateMultiParentConfigurationBuilder.htm" />
+          <HelpTOCNode Title="CreateWinAuthHttpServerConnection Method " Url="html/M_Aras_IOM_IomFactory_CreateWinAuthHttpServerConnection.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="3d7ffc23-b313-4fd1-b035-c1feff648004" Title="IServerConnection Interface" Url="html/T_Aras_IOM_IServerConnection.htm">
+        <HelpTOCNode Id="14c72f86-07c9-40e3-a47c-4e97cf3d1492" Title="IServerConnection Methods" Url="html/Methods_T_Aras_IOM_IServerConnection.htm">
+          <HelpTOCNode Title="CallAction Method " Url="html/M_Aras_IOM_IServerConnection_CallAction.htm" />
+          <HelpTOCNode Title="GetDatabaseName Method " Url="html/M_Aras_IOM_IServerConnection_GetDatabaseName.htm" />
+          <HelpTOCNode Title="GetDatabases Method " Url="html/M_Aras_IOM_IServerConnection_GetDatabases.htm" />
+          <HelpTOCNode Id="6df47e07-5fe0-4dd0-b6a3-c3c95904ed2b" Title="GetLicenseInfo Method " Url="html/Overload_Aras_IOM_IServerConnection_GetLicenseInfo.htm">
+            <HelpTOCNode Title="GetLicenseInfo Method " Url="html/M_Aras_IOM_IServerConnection_GetLicenseInfo.htm" />
+            <HelpTOCNode Title="GetLicenseInfo Method (String, String)" Url="html/M_Aras_IOM_IServerConnection_GetLicenseInfo_1.htm" />
+          </HelpTOCNode>
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="f35df0e7-76b9-42c0-8352-8936fab338d7" Title="Item Class" Url="html/T_Aras_IOM_Item.htm">
+        <HelpTOCNode Id="e4756ec9-c7a7-4081-90cd-5a18a4cdda3d" Title="Item Properties" Url="html/Properties_T_Aras_IOM_Item.htm">
+          <HelpTOCNode Title="dom Property " Url="html/P_Aras_IOM_Item_dom.htm" />
+          <HelpTOCNode Title="node Property " Url="html/P_Aras_IOM_Item_node.htm" />
+          <HelpTOCNode Title="nodeList Property " Url="html/P_Aras_IOM_Item_nodeList.htm" />
+        </HelpTOCNode>
+        <HelpTOCNode Id="4d4e1cf0-f9de-4ffa-99ca-0466db5056d8" Title="Item Methods" Url="html/Methods_T_Aras_IOM_Item.htm">
+          <HelpTOCNode Title="addRelationship Method " Url="html/M_Aras_IOM_Item_addRelationship.htm" />
+          <HelpTOCNode Title="appendItem Method " Url="html/M_Aras_IOM_Item_appendItem.htm" />
+          <HelpTOCNode Id="8a39fa88-9fcd-4660-a194-3869f95ae372" Title="apply Method " Url="html/Overload_Aras_IOM_Item_apply.htm">
+            <HelpTOCNode Title="apply Method " Url="html/M_Aras_IOM_Item_apply.htm" />
+            <HelpTOCNode Title="apply Method (Hashtable)" Url="html/M_Aras_IOM_Item_apply_1.htm" />
+            <HelpTOCNode Title="apply Method (String)" Url="html/M_Aras_IOM_Item_apply_2.htm" />
+            <HelpTOCNode Title="apply Method (String, Hashtable)" Url="html/M_Aras_IOM_Item_apply_3.htm" />
+            <HelpTOCNode Title="apply Method (String, Hashtable, String)" Url="html/M_Aras_IOM_Item_apply_4.htm" />
+          </HelpTOCNode>
+          <HelpTOCNode Title="applyStylesheet Method " Url="html/M_Aras_IOM_Item_applyStylesheet.htm" />
+          <HelpTOCNode Id="5661e048-83cc-4eea-8470-b2a9cb732608" Title="attachPhysicalFile Method " Url="html/Overload_Aras_IOM_Item_attachPhysicalFile.htm">
+            <HelpTOCNode Title="attachPhysicalFile Method (String)" Url="html/M_Aras_IOM_Item_attachPhysicalFile.htm" />
+            <HelpTOCNode Title="attachPhysicalFile Method (String, String)" Url="html/M_Aras_IOM_Item_attachPhysicalFile_1.htm" />
+          </HelpTOCNode>
+          <HelpTOCNode Title="attachPhysicalFileViaStream Method " Url="html/M_Aras_IOM_Item_attachPhysicalFileViaStream.htm" />
+          <HelpTOCNode Title="cancelWorkflow Method " Url="html/M_Aras_IOM_Item_cancelWorkflow.htm" />
+          <HelpTOCNode Title="checkout Method " Url="html/M_Aras_IOM_Item_checkout.htm" />
+          <HelpTOCNode Title="clone Method " Url="html/M_Aras_IOM_Item_clone.htm" />
+          <HelpTOCNode Title="closeWorkflow Method " Url="html/M_Aras_IOM_Item_closeWorkflow.htm" />
+          <HelpTOCNode Title="createPropertyItem Method " Url="html/M_Aras_IOM_Item_createPropertyItem.htm" />
+          <HelpTOCNode Title="createRelatedItem Method " Url="html/M_Aras_IOM_Item_createRelatedItem.htm" />
+          <HelpTOCNode Title="createRelationship Method " Url="html/M_Aras_IOM_Item_createRelationship.htm" />
+          <HelpTOCNode Title="email Method " Url="html/M_Aras_IOM_Item_email.htm" />
+          <HelpTOCNode Title="fetchDefaultPropertyValues Method " Url="html/M_Aras_IOM_Item_fetchDefaultPropertyValues.htm" />
+          <HelpTOCNode Title="fetchFileProperty Method " Url="html/M_Aras_IOM_Item_fetchFileProperty.htm" />
+          <HelpTOCNode Title="fetchFilePropertyWithStream Method " Url="html/M_Aras_IOM_Item_fetchFilePropertyWithStream.htm" />
+          <HelpTOCNode Title="fetchLockStatus Method " Url="html/M_Aras_IOM_Item_fetchLockStatus.htm" />
+          <HelpTOCNode Id="7c306279-4123-425c-aa57-d2382a3c039f" Title="fetchRelationships Method " Url="html/Overload_Aras_IOM_Item_fetchRelationships.htm">
+            <HelpTOCNode Title="fetchRelationships Method (String)" Url="html/M_Aras_IOM_Item_fetchRelationships.htm" />
+            <HelpTOCNode Title="fetchRelationships Method (String, String)" Url="html/M_Aras_IOM_Item_fetchRelationships_1.htm" />
+            <HelpTOCNode Title="fetchRelationships Method (String, String, String)" Url="html/M_Aras_IOM_Item_fetchRelationships_2.htm" />
+          </HelpTOCNode>
+          <HelpTOCNode Title="getAction Method " Url="html/M_Aras_IOM_Item_getAction.htm" />
+          <HelpTOCNode Id="adce9fc3-03ce-4c82-8e4c-559ddaead2ce" Title="getAttribute Method " Url="html/Overload_Aras_IOM_Item_getAttribute.htm">
+            <HelpTOCNode Title="getAttribute Method (String)" Url="html/M_Aras_IOM_Item_getAttribute.htm" />
+            <HelpTOCNode Title="getAttribute Method (String, String)" Url="html/M_Aras_IOM_Item_getAttribute_1.htm" />
+          </HelpTOCNode>
+          <HelpTOCNode Title="getErrorCode Method " Url="html/M_Aras_IOM_Item_getErrorCode.htm" />
+          <HelpTOCNode Title="getErrorDetail Method " Url="html/M_Aras_IOM_Item_getErrorDetail.htm" />
+          <HelpTOCNode Title="getErrorSource Method " Url="html/M_Aras_IOM_Item_getErrorSource.htm" />
+          <HelpTOCNode Title="getErrorString Method " Url="html/M_Aras_IOM_Item_getErrorString.htm" />
+          <HelpTOCNode Title="getErrorWho Method " Url="html/M_Aras_IOM_Item_getErrorWho.htm" />
+          <HelpTOCNode Title="getFileName Method " Url="html/M_Aras_IOM_Item_getFileName.htm" />
+          <HelpTOCNode Title="getID Method " Url="html/M_Aras_IOM_Item_getID.htm" />
+          <HelpTOCNode Title="getInnovator Method " Url="html/M_Aras_IOM_Item_getInnovator.htm" />
+          <HelpTOCNode Title="getItemByIndex Method " Url="html/M_Aras_IOM_Item_getItemByIndex.htm" />
+          <HelpTOCNode Title="getItemCount Method " Url="html/M_Aras_IOM_Item_getItemCount.htm" />
+          <HelpTOCNode Title="getItemsByXPath Method " Url="html/M_Aras_IOM_Item_getItemsByXPath.htm" />
+          <HelpTOCNode Title="getLockStatus Method " Url="html/M_Aras_IOM_Item_getLockStatus.htm" />
+          <HelpTOCNode Title="getLogicalChildren Method " Url="html/M_Aras_IOM_Item_getLogicalChildren.htm" />
+          <HelpTOCNode Title="getLogicalItems Method " Url="html/M_Aras_IOM_Item_getLogicalItems.htm" />
+          <HelpTOCNode Title="getNewID Method " Url="html/M_Aras_IOM_Item_getNewID.htm" />
+          <HelpTOCNode Title="getParentItem Method " Url="html/M_Aras_IOM_Item_getParentItem.htm" />
+          <HelpTOCNode Id="61d784ef-a07d-4dc4-ac8f-4633fe0f9e7b" Title="getProperty Method " Url="html/Overload_Aras_IOM_Item_getProperty.htm">
+            <HelpTOCNode Title="getProperty Method (String)" Url="html/M_Aras_IOM_Item_getProperty.htm" />
+            <HelpTOCNode Title="getProperty Method (String, String)" Url="html/M_Aras_IOM_Item_getProperty_1.htm" />
+            <HelpTOCNode Title="getProperty Method (String, String, String)" Url="html/M_Aras_IOM_Item_getProperty_2.htm" />
+          </HelpTOCNode>
+          <HelpTOCNode Id="27308b9f-180a-47e7-92fb-5fd9248767d2" Title="getPropertyAttribute Method " Url="html/Overload_Aras_IOM_Item_getPropertyAttribute.htm">
+            <HelpTOCNode Title="getPropertyAttribute Method (String, String)" Url="html/M_Aras_IOM_Item_getPropertyAttribute.htm" />
+            <HelpTOCNode Title="getPropertyAttribute Method (String, String, String)" Url="html/M_Aras_IOM_Item_getPropertyAttribute_1.htm" />
+            <HelpTOCNode Title="getPropertyAttribute Method (String, String, String, String)" Url="html/M_Aras_IOM_Item_getPropertyAttribute_2.htm" />
+          </HelpTOCNode>
+          <HelpTOCNode Id="a952b83a-1080-4563-af96-56d78e646d95" Title="getPropertyCondition Method " Url="html/Overload_Aras_IOM_Item_getPropertyCondition.htm">
+            <HelpTOCNode Title="getPropertyCondition Method (String)" Url="html/M_Aras_IOM_Item_getPropertyCondition.htm" />
+            <HelpTOCNode Title="getPropertyCondition Method (String, String)" Url="html/M_Aras_IOM_Item_getPropertyCondition_1.htm" />
+          </HelpTOCNode>
+          <HelpTOCNode Title="getPropertyItem Method " Url="html/M_Aras_IOM_Item_getPropertyItem.htm" />
+          <HelpTOCNode Title="getRelatedItem Method " Url="html/M_Aras_IOM_Item_getRelatedItem.htm" />
+          <HelpTOCNode Title="getRelatedItemID Method " Url="html/M_Aras_IOM_Item_getRelatedItemID.htm" />
+          <HelpTOCNode Id="f7fb399d-0840-445d-b9fb-a421cfbd1323" Title="getRelationships Method " Url="html/Overload_Aras_IOM_Item_getRelationships.htm">
+            <HelpTOCNode Title="getRelationships Method " Url="html/M_Aras_IOM_Item_getRelationships.htm" />
+            <HelpTOCNode Title="getRelationships Method (String)" Url="html/M_Aras_IOM_Item_getRelationships_1.htm" />
+            <HelpTOCNode Title="getRelationships Method (String, String)" Url="html/M_Aras_IOM_Item_getRelationships_2.htm" />
+            <HelpTOCNode Title="getRelationships Method (String, String, String)" Url="html/M_Aras_IOM_Item_getRelationships_3.htm" />
+          </HelpTOCNode>
+          <HelpTOCNode Title="getResult Method " Url="html/M_Aras_IOM_Item_getResult.htm" />
+          <HelpTOCNode Title="getType Method " Url="html/M_Aras_IOM_Item_getType.htm" />
+          <HelpTOCNode Title="instantiateWorkflow Method " Url="html/M_Aras_IOM_Item_instantiateWorkflow.htm" />
+          <HelpTOCNode Title="isCollection Method " Url="html/M_Aras_IOM_Item_isCollection.htm" />
+          <HelpTOCNode Title="isEmpty Method " Url="html/M_Aras_IOM_Item_isEmpty.htm" />
+          <HelpTOCNode Title="isError Method " Url="html/M_Aras_IOM_Item_isError.htm" />
+          <HelpTOCNode Title="isLocked Method " Url="html/M_Aras_IOM_Item_isLocked.htm" />
+          <HelpTOCNode Title="isLogical Method " Url="html/M_Aras_IOM_Item_isLogical.htm" />
+          <HelpTOCNode Title="isNew Method " Url="html/M_Aras_IOM_Item_isNew.htm" />
+          <HelpTOCNode Title="isRoot Method " Url="html/M_Aras_IOM_Item_isRoot.htm" />
+          <HelpTOCNode Title="loadAML Method " Url="html/M_Aras_IOM_Item_loadAML.htm" />
+          <HelpTOCNode Title="lockItem Method " Url="html/M_Aras_IOM_Item_lockItem.htm" />
+          <HelpTOCNode Title="newAND Method " Url="html/M_Aras_IOM_Item_newAND.htm" />
+          <HelpTOCNode Title="newInnovator Method " Url="html/M_Aras_IOM_Item_newInnovator.htm" />
+          <HelpTOCNode Id="de4ceecc-679c-4438-b999-72ad158ce067" Title="newItem Method " Url="html/Overload_Aras_IOM_Item_newItem.htm">
+            <HelpTOCNode Title="newItem Method " Url="html/M_Aras_IOM_Item_newItem.htm" />
+            <HelpTOCNode Title="newItem Method (String)" Url="html/M_Aras_IOM_Item_newItem_1.htm" />
+            <HelpTOCNode Title="newItem Method (String, String)" Url="html/M_Aras_IOM_Item_newItem_2.htm" />
+          </HelpTOCNode>
+          <HelpTOCNode Title="newNOT Method " Url="html/M_Aras_IOM_Item_newNOT.htm" />
+          <HelpTOCNode Title="newOR Method " Url="html/M_Aras_IOM_Item_newOR.htm" />
+          <HelpTOCNode Title="newXMLDocument Method " Url="html/M_Aras_IOM_Item_newXMLDocument.htm" />
+          <HelpTOCNode Title="promote Method " Url="html/M_Aras_IOM_Item_promote.htm" />
+          <HelpTOCNode Title="removeAttribute Method " Url="html/M_Aras_IOM_Item_removeAttribute.htm" />
+          <HelpTOCNode Title="removeItem Method " Url="html/M_Aras_IOM_Item_removeItem.htm" />
+          <HelpTOCNode Title="removeLogical Method " Url="html/M_Aras_IOM_Item_removeLogical.htm" />
+          <HelpTOCNode Id="3513e6e2-a387-4f5a-8c35-447d2d0ab4c3" Title="removeProperty Method " Url="html/Overload_Aras_IOM_Item_removeProperty.htm">
+            <HelpTOCNode Title="removeProperty Method (String)" Url="html/M_Aras_IOM_Item_removeProperty.htm" />
+            <HelpTOCNode Title="removeProperty Method (String, String)" Url="html/M_Aras_IOM_Item_removeProperty_1.htm" />
+          </HelpTOCNode>
+          <HelpTOCNode Id="c9188b7a-c215-415f-8b9d-0a96dd976a7f" Title="removePropertyAttribute Method " Url="html/Overload_Aras_IOM_Item_removePropertyAttribute.htm">
+            <HelpTOCNode Title="removePropertyAttribute Method (String, String)" Url="html/M_Aras_IOM_Item_removePropertyAttribute.htm" />
+            <HelpTOCNode Title="removePropertyAttribute Method (String, String, String)" Url="html/M_Aras_IOM_Item_removePropertyAttribute_1.htm" />
+          </HelpTOCNode>
+          <HelpTOCNode Title="removeRelationship Method " Url="html/M_Aras_IOM_Item_removeRelationship.htm" />
+          <HelpTOCNode Title="setAction Method " Url="html/M_Aras_IOM_Item_setAction.htm" />
+          <HelpTOCNode Title="setAttribute Method " Url="html/M_Aras_IOM_Item_setAttribute.htm" />
+          <HelpTOCNode Title="setErrorCode Method " Url="html/M_Aras_IOM_Item_setErrorCode.htm" />
+          <HelpTOCNode Title="setErrorDetail Method " Url="html/M_Aras_IOM_Item_setErrorDetail.htm" />
+          <HelpTOCNode Title="setErrorSource Method " Url="html/M_Aras_IOM_Item_setErrorSource.htm" />
+          <HelpTOCNode Title="setErrorString Method " Url="html/M_Aras_IOM_Item_setErrorString.htm" />
+          <HelpTOCNode Title="setErrorWho Method " Url="html/M_Aras_IOM_Item_setErrorWho.htm" />
+          <HelpTOCNode Title="setFileName Method " Url="html/M_Aras_IOM_Item_setFileName.htm" />
+          <HelpTOCNode Title="setFileProperty Method " Url="html/M_Aras_IOM_Item_setFileProperty.htm" />
+          <HelpTOCNode Title="setFilePropertyViaStream Method " Url="html/M_Aras_IOM_Item_setFilePropertyViaStream.htm" />
+          <HelpTOCNode Title="setID Method " Url="html/M_Aras_IOM_Item_setID.htm" />
+          <HelpTOCNode Title="setNewID Method " Url="html/M_Aras_IOM_Item_setNewID.htm" />
+          <HelpTOCNode Id="132550c5-c670-42cb-803c-29327598dec1" Title="setProperty Method " Url="html/Overload_Aras_IOM_Item_setProperty.htm">
+            <HelpTOCNode Title="setProperty Method (String, String)" Url="html/M_Aras_IOM_Item_setProperty.htm" />
+            <HelpTOCNode Title="setProperty Method (String, String, String)" Url="html/M_Aras_IOM_Item_setProperty_1.htm" />
+          </HelpTOCNode>
+          <HelpTOCNode Id="14cb747b-6a53-42df-a7cc-3cd48fc33d60" Title="setPropertyAttribute Method " Url="html/Overload_Aras_IOM_Item_setPropertyAttribute.htm">
+            <HelpTOCNode Title="setPropertyAttribute Method (String, String, String)" Url="html/M_Aras_IOM_Item_setPropertyAttribute.htm" />
+            <HelpTOCNode Title="setPropertyAttribute Method (String, String, String, String)" Url="html/M_Aras_IOM_Item_setPropertyAttribute_1.htm" />
+          </HelpTOCNode>
+          <HelpTOCNode Id="d882881b-57ce-4642-b71c-d9ef0c831588" Title="setPropertyCondition Method " Url="html/Overload_Aras_IOM_Item_setPropertyCondition.htm">
+            <HelpTOCNode Title="setPropertyCondition Method (String, String)" Url="html/M_Aras_IOM_Item_setPropertyCondition.htm" />
+            <HelpTOCNode Title="setPropertyCondition Method (String, String, String)" Url="html/M_Aras_IOM_Item_setPropertyCondition_1.htm" />
+          </HelpTOCNode>
+          <HelpTOCNode Title="setPropertyItem Method " Url="html/M_Aras_IOM_Item_setPropertyItem.htm" />
+          <HelpTOCNode Title="setRelatedItem Method " Url="html/M_Aras_IOM_Item_setRelatedItem.htm" />
+          <HelpTOCNode Title="setType Method " Url="html/M_Aras_IOM_Item_setType.htm" />
+          <HelpTOCNode Title="startWorkflow Method " Url="html/M_Aras_IOM_Item_startWorkflow.htm" />
+          <HelpTOCNode Title="ToString Method " Url="html/M_Aras_IOM_Item_ToString.htm" />
+          <HelpTOCNode Title="unlockItem Method " Url="html/M_Aras_IOM_Item_unlockItem.htm" />
+        </HelpTOCNode>
+        <HelpTOCNode Id="3abface2-96aa-49d6-91e1-804b484478fc" Title="Item Fields" Url="html/Fields_T_Aras_IOM_Item.htm">
+          <HelpTOCNode Title="XPathFault Field" Url="html/F_Aras_IOM_Item_XPathFault.htm" />
+          <HelpTOCNode Title="XPathResult Field" Url="html/F_Aras_IOM_Item_XPathResult.htm" />
+          <HelpTOCNode Title="XPathResultItem Field" Url="html/F_Aras_IOM_Item_XPathResultItem.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="ab04ea7b-69a6-41bf-8b9e-a9aad54c6640" Title="RequestFactory Class" Url="html/T_Aras_IOM_RequestFactory.htm">
+        <HelpTOCNode Id="4e8dec90-f8e1-4250-9d27-a944e3341054" Title="RequestFactory Methods" Url="html/Methods_T_Aras_IOM_RequestFactory.htm">
+          <HelpTOCNode Title="SetClientCertificate Method " Url="html/M_Aras_IOM_RequestFactory_SetClientCertificate.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="648e90e0-fe8b-4bd6-abcc-62420324f1a2" Title="ServerConnectionBase Class" Url="html/T_Aras_IOM_ServerConnectionBase.htm">
+        <HelpTOCNode Id="5c16240f-b3f1-45b3-9889-5d380ea6eff2" Title="ServerConnectionBase Methods" Url="html/Methods_T_Aras_IOM_ServerConnectionBase.htm">
+          <HelpTOCNode Title="CallAction Method " Url="html/M_Aras_IOM_ServerConnectionBase_CallAction.htm" />
+          <HelpTOCNode Title="GetDatabaseName Method " Url="html/M_Aras_IOM_ServerConnectionBase_GetDatabaseName.htm" />
+          <HelpTOCNode Title="GetDatabases Method " Url="html/M_Aras_IOM_ServerConnectionBase_GetDatabases.htm" />
+          <HelpTOCNode Id="16129524-79bd-4881-b25f-b69bcaf64f9f" Title="GetLicenseInfo Method " Url="html/Overload_Aras_IOM_ServerConnectionBase_GetLicenseInfo.htm">
+            <HelpTOCNode Title="GetLicenseInfo Method " Url="html/M_Aras_IOM_ServerConnectionBase_GetLicenseInfo.htm" />
+            <HelpTOCNode Title="GetLicenseInfo Method (String, String)" Url="html/M_Aras_IOM_ServerConnectionBase_GetLicenseInfo_1.htm" />
+          </HelpTOCNode>
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Title="UrlType Enumeration" Url="html/T_Aras_IOM_UrlType.htm" />
+      <HelpTOCNode Title="VaultUrlType Enumeration" Url="html/T_Aras_IOM_VaultUrlType.htm" />
+      <HelpTOCNode Id="e9255d92-627d-4f1d-ab8f-130ed678473d" Title="WinAuthHttpServerConnection Class" Url="html/T_Aras_IOM_WinAuthHttpServerConnection.htm">
+        <HelpTOCNode Title="WinAuthHttpServerConnection Properties" Url="html/Properties_T_Aras_IOM_WinAuthHttpServerConnection.htm" />
+        <HelpTOCNode Title="WinAuthHttpServerConnection Methods" Url="html/Methods_T_Aras_IOM_WinAuthHttpServerConnection.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="0d123a1a-eca8-4271-bf54-1c565b01ac9e" Title="Aras.IOM.OAuth" Url="html/N_Aras_IOM_OAuth.htm">
+      <HelpTOCNode Id="aeeec2c7-be85-4485-acea-a65be957808a" Title="AuthorizationFlowTokenProvider Class" Url="html/T_Aras_IOM_OAuth_AuthorizationFlowTokenProvider.htm">
+        <HelpTOCNode Title="AuthorizationFlowTokenProvider Constructor " Url="html/M_Aras_IOM_OAuth_AuthorizationFlowTokenProvider__ctor.htm" />
+        <HelpTOCNode Id="5f19e688-5611-4b9b-9c77-a52f41055df0" Title="AuthorizationFlowTokenProvider Methods" Url="html/Methods_T_Aras_IOM_OAuth_AuthorizationFlowTokenProvider.htm">
+          <HelpTOCNode Title="GetAccessTokenAsync Method " Url="html/M_Aras_IOM_OAuth_AuthorizationFlowTokenProvider_GetAccessTokenAsync.htm" />
+          <HelpTOCNode Title="LoginAsync Method " Url="html/M_Aras_IOM_OAuth_AuthorizationFlowTokenProvider_LoginAsync.htm" />
+          <HelpTOCNode Title="LogoutAsync Method " Url="html/M_Aras_IOM_OAuth_AuthorizationFlowTokenProvider_LogoutAsync.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="8af750a9-568a-4758-a77a-5dbde975801c" Title="AuthorizationFlowTokenProviderOptions Class" Url="html/T_Aras_IOM_OAuth_AuthorizationFlowTokenProviderOptions.htm">
+        <HelpTOCNode Title="AuthorizationFlowTokenProviderOptions Constructor " Url="html/M_Aras_IOM_OAuth_AuthorizationFlowTokenProviderOptions__ctor.htm" />
+        <HelpTOCNode Id="9198ff13-9e5c-4b9d-96c6-02a879ea5a92" Title="AuthorizationFlowTokenProviderOptions Properties" Url="html/Properties_T_Aras_IOM_OAuth_AuthorizationFlowTokenProviderOptions.htm">
+          <HelpTOCNode Title="AuthenticationType Property " Url="html/P_Aras_IOM_OAuth_AuthorizationFlowTokenProviderOptions_AuthenticationType.htm" />
+          <HelpTOCNode Title="ClientId Property " Url="html/P_Aras_IOM_OAuth_AuthorizationFlowTokenProviderOptions_ClientId.htm" />
+          <HelpTOCNode Title="Database Property " Url="html/P_Aras_IOM_OAuth_AuthorizationFlowTokenProviderOptions_Database.htm" />
+          <HelpTOCNode Title="DiscoveryDocument Property " Url="html/P_Aras_IOM_OAuth_AuthorizationFlowTokenProviderOptions_DiscoveryDocument.htm" />
+          <HelpTOCNode Title="GrantType Property " Url="html/P_Aras_IOM_OAuth_AuthorizationFlowTokenProviderOptions_GrantType.htm" />
+          <HelpTOCNode Title="Navigator Property " Url="html/P_Aras_IOM_OAuth_AuthorizationFlowTokenProviderOptions_Navigator.htm" />
+          <HelpTOCNode Title="Prompt Property " Url="html/P_Aras_IOM_OAuth_AuthorizationFlowTokenProviderOptions_Prompt.htm" />
+          <HelpTOCNode Title="RedirectUri Property " Url="html/P_Aras_IOM_OAuth_AuthorizationFlowTokenProviderOptions_RedirectUri.htm" />
+          <HelpTOCNode Title="ResponseMode Property " Url="html/P_Aras_IOM_OAuth_AuthorizationFlowTokenProviderOptions_ResponseMode.htm" />
+          <HelpTOCNode Title="Scope Property " Url="html/P_Aras_IOM_OAuth_AuthorizationFlowTokenProviderOptions_Scope.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="65c4670f-f60b-4b1d-919d-01384a519bca" Title="CertificateTokenProvider Class" Url="html/T_Aras_IOM_OAuth_CertificateTokenProvider.htm">
+        <HelpTOCNode Title="CertificateTokenProvider Constructor " Url="html/M_Aras_IOM_OAuth_CertificateTokenProvider__ctor.htm" />
+        <HelpTOCNode Id="e1261c11-0999-4faa-a789-f08107aa6752" Title="CertificateTokenProvider Methods" Url="html/Methods_T_Aras_IOM_OAuth_CertificateTokenProvider.htm">
+          <HelpTOCNode Title="GetAccessTokenAsync Method " Url="html/M_Aras_IOM_OAuth_CertificateTokenProvider_GetAccessTokenAsync.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="ff62a2b3-0aa3-4711-abcc-353271fbb8d1" Title="CertificateTokenProviderOptions Class" Url="html/T_Aras_IOM_OAuth_CertificateTokenProviderOptions.htm">
+        <HelpTOCNode Title="CertificateTokenProviderOptions Constructor " Url="html/M_Aras_IOM_OAuth_CertificateTokenProviderOptions__ctor.htm" />
+        <HelpTOCNode Id="88674dbc-6a64-4bcb-9172-edd790cfed9a" Title="CertificateTokenProviderOptions Properties" Url="html/Properties_T_Aras_IOM_OAuth_CertificateTokenProviderOptions.htm">
+          <HelpTOCNode Title="AuthenticationType Property " Url="html/P_Aras_IOM_OAuth_CertificateTokenProviderOptions_AuthenticationType.htm" />
+          <HelpTOCNode Title="ClientId Property " Url="html/P_Aras_IOM_OAuth_CertificateTokenProviderOptions_ClientId.htm" />
+          <HelpTOCNode Title="Database Property " Url="html/P_Aras_IOM_OAuth_CertificateTokenProviderOptions_Database.htm" />
+          <HelpTOCNode Title="DiscoveryDocument Property " Url="html/P_Aras_IOM_OAuth_CertificateTokenProviderOptions_DiscoveryDocument.htm" />
+          <HelpTOCNode Title="MaxRedirectsCount Property " Url="html/P_Aras_IOM_OAuth_CertificateTokenProviderOptions_MaxRedirectsCount.htm" />
+          <HelpTOCNode Title="RedirectUri Property " Url="html/P_Aras_IOM_OAuth_CertificateTokenProviderOptions_RedirectUri.htm" />
+          <HelpTOCNode Title="Scope Property " Url="html/P_Aras_IOM_OAuth_CertificateTokenProviderOptions_Scope.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="208d355f-50f0-4af9-bb90-c149c2ad9f87" Title="ClientAssertion Class" Url="html/T_Aras_IOM_OAuth_ClientAssertion.htm">
+        <HelpTOCNode Title="ClientAssertion Constructor " Url="html/M_Aras_IOM_OAuth_ClientAssertion__ctor.htm" />
+        <HelpTOCNode Id="741a9959-cf09-46c2-9ea5-55431861ea99" Title="ClientAssertion Properties" Url="html/Properties_T_Aras_IOM_OAuth_ClientAssertion.htm">
+          <HelpTOCNode Title="Type Property " Url="html/P_Aras_IOM_OAuth_ClientAssertion_Type.htm" />
+          <HelpTOCNode Title="Value Property " Url="html/P_Aras_IOM_OAuth_ClientAssertion_Value.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="94f4534d-57f1-4c44-93f0-9017820873ef" Title="DiscoveryDocument Class" Url="html/T_Aras_IOM_OAuth_DiscoveryDocument.htm">
+        <HelpTOCNode Title="DiscoveryDocument Constructor " Url="html/M_Aras_IOM_OAuth_DiscoveryDocument__ctor.htm" />
+        <HelpTOCNode Id="44d33be1-b6c8-4998-811b-c0385e104205" Title="DiscoveryDocument Properties" Url="html/Properties_T_Aras_IOM_OAuth_DiscoveryDocument.htm">
+          <HelpTOCNode Title="AuthorizeEndpoint Property " Url="html/P_Aras_IOM_OAuth_DiscoveryDocument_AuthorizeEndpoint.htm" />
+          <HelpTOCNode Title="EndSessionEndpoint Property " Url="html/P_Aras_IOM_OAuth_DiscoveryDocument_EndSessionEndpoint.htm" />
+          <HelpTOCNode Title="Issuer Property " Url="html/P_Aras_IOM_OAuth_DiscoveryDocument_Issuer.htm" />
+          <HelpTOCNode Title="JwksUri Property " Url="html/P_Aras_IOM_OAuth_DiscoveryDocument_JwksUri.htm" />
+          <HelpTOCNode Title="KeySetJson Property " Url="html/P_Aras_IOM_OAuth_DiscoveryDocument_KeySetJson.htm" />
+          <HelpTOCNode Title="ProtocolInfo Property " Url="html/P_Aras_IOM_OAuth_DiscoveryDocument_ProtocolInfo.htm" />
+          <HelpTOCNode Title="ProtocolType Property " Url="html/P_Aras_IOM_OAuth_DiscoveryDocument_ProtocolType.htm" />
+          <HelpTOCNode Title="ProtocolVersion Property " Url="html/P_Aras_IOM_OAuth_DiscoveryDocument_ProtocolVersion.htm" />
+          <HelpTOCNode Title="TokenEndpoint Property " Url="html/P_Aras_IOM_OAuth_DiscoveryDocument_TokenEndpoint.htm" />
+        </HelpTOCNode>
+        <HelpTOCNode Id="d9675e9c-3245-4b7c-8e35-66ba0be611a7" Title="DiscoveryDocument Methods" Url="html/Methods_T_Aras_IOM_OAuth_DiscoveryDocument.htm">
+          <HelpTOCNode Title="TryGetBoolean Method " Url="html/M_Aras_IOM_OAuth_DiscoveryDocument_TryGetBoolean.htm" />
+          <HelpTOCNode Title="TryGetString Method " Url="html/M_Aras_IOM_OAuth_DiscoveryDocument_TryGetString.htm" />
+          <HelpTOCNode Title="TryGetStringArray Method " Url="html/M_Aras_IOM_OAuth_DiscoveryDocument_TryGetStringArray.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="00dea6d3-7084-4aff-9d9d-9abefdf1f357" Title="DiscoveryDocumentProvider Class" Url="html/T_Aras_IOM_OAuth_DiscoveryDocumentProvider.htm">
+        <HelpTOCNode Title="DiscoveryDocumentProvider Constructor " Url="html/M_Aras_IOM_OAuth_DiscoveryDocumentProvider__ctor.htm" />
+        <HelpTOCNode Id="e87ea73c-bcda-4f54-9f0b-f6c4e7e50d68" Title="DiscoveryDocumentProvider Methods" Url="html/Methods_T_Aras_IOM_OAuth_DiscoveryDocumentProvider.htm">
+          <HelpTOCNode Title="GetDiscoveryDocumentAsync Method " Url="html/M_Aras_IOM_OAuth_DiscoveryDocumentProvider_GetDiscoveryDocumentAsync.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Title="GrantType Enumeration" Url="html/T_Aras_IOM_OAuth_GrantType.htm" />
+      <HelpTOCNode Id="9b24e5c7-20fe-4f47-8174-df42ba2d0609" Title="IClientAssertionProvider Interface" Url="html/T_Aras_IOM_OAuth_IClientAssertionProvider.htm">
+        <HelpTOCNode Id="b1577a00-8e18-420f-b932-14bf042593a2" Title="IClientAssertionProvider Methods" Url="html/Methods_T_Aras_IOM_OAuth_IClientAssertionProvider.htm">
+          <HelpTOCNode Title="GetClientAssertionAsync Method " Url="html/M_Aras_IOM_OAuth_IClientAssertionProvider_GetClientAssertionAsync.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="06af69fc-a6cf-4c3f-9466-e4339081196d" Title="IDiscoveryDocumentProvider Interface" Url="html/T_Aras_IOM_OAuth_IDiscoveryDocumentProvider.htm">
+        <HelpTOCNode Id="c1ee8b3d-c5fe-40d5-b8e7-85eaf3f7a49b" Title="IDiscoveryDocumentProvider Methods" Url="html/Methods_T_Aras_IOM_OAuth_IDiscoveryDocumentProvider.htm">
+          <HelpTOCNode Title="GetDiscoveryDocumentAsync Method " Url="html/M_Aras_IOM_OAuth_IDiscoveryDocumentProvider_GetDiscoveryDocumentAsync.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="cc91701c-2593-4afe-b0bd-92b2ef5f823c" Title="ImpersonateTokenProvider Class" Url="html/T_Aras_IOM_OAuth_ImpersonateTokenProvider.htm">
+        <HelpTOCNode Title="ImpersonateTokenProvider Constructor " Url="html/M_Aras_IOM_OAuth_ImpersonateTokenProvider__ctor.htm" />
+        <HelpTOCNode Id="c081f54f-90c5-46ec-8818-7b4e81cfe6fc" Title="ImpersonateTokenProvider Methods" Url="html/Methods_T_Aras_IOM_OAuth_ImpersonateTokenProvider.htm">
+          <HelpTOCNode Title="GetAccessTokenAsync Method " Url="html/M_Aras_IOM_OAuth_ImpersonateTokenProvider_GetAccessTokenAsync.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="ccef8792-5a67-4d51-9af1-191d58ddb5d9" Title="ImpersonateTokenProviderOptions Class" Url="html/T_Aras_IOM_OAuth_ImpersonateTokenProviderOptions.htm">
+        <HelpTOCNode Title="ImpersonateTokenProviderOptions Constructor " Url="html/M_Aras_IOM_OAuth_ImpersonateTokenProviderOptions__ctor.htm" />
+        <HelpTOCNode Id="a4553f7f-2a4f-4a05-a310-cee445437e16" Title="ImpersonateTokenProviderOptions Properties" Url="html/Properties_T_Aras_IOM_OAuth_ImpersonateTokenProviderOptions.htm">
+          <HelpTOCNode Title="ClientAssertionProvider Property " Url="html/P_Aras_IOM_OAuth_ImpersonateTokenProviderOptions_ClientAssertionProvider.htm" />
+          <HelpTOCNode Title="Database Property " Url="html/P_Aras_IOM_OAuth_ImpersonateTokenProviderOptions_Database.htm" />
+          <HelpTOCNode Title="Scope Property " Url="html/P_Aras_IOM_OAuth_ImpersonateTokenProviderOptions_Scope.htm" />
+          <HelpTOCNode Title="UserName Property " Url="html/P_Aras_IOM_OAuth_ImpersonateTokenProviderOptions_UserName.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="5274ad12-25b4-41c1-b37f-432f89a4cd4d" Title="INavigator Interface" Url="html/T_Aras_IOM_OAuth_INavigator.htm">
+        <HelpTOCNode Id="ee82dbf7-062a-4fa9-ade9-9233888c1529" Title="INavigator Methods" Url="html/Methods_T_Aras_IOM_OAuth_INavigator.htm">
+          <HelpTOCNode Title="NavigateAsync Method " Url="html/M_Aras_IOM_OAuth_INavigator_NavigateAsync.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="d801d48d-b1a0-4458-8921-4ad3f5346b27" Title="ITokenProvider Interface" Url="html/T_Aras_IOM_OAuth_ITokenProvider.htm">
+        <HelpTOCNode Id="6b1001f7-e900-48f2-8252-24fafffa3888" Title="ITokenProvider Methods" Url="html/Methods_T_Aras_IOM_OAuth_ITokenProvider.htm">
+          <HelpTOCNode Title="GetAccessTokenAsync Method " Url="html/M_Aras_IOM_OAuth_ITokenProvider_GetAccessTokenAsync.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="36c9342f-b06a-43a1-b207-573ed4e4c3cc" Title="ITokenProviderSession Interface" Url="html/T_Aras_IOM_OAuth_ITokenProviderSession.htm">
+        <HelpTOCNode Id="a12d759d-6924-4612-a2c9-9381ec8dc74f" Title="ITokenProviderSession Methods" Url="html/Methods_T_Aras_IOM_OAuth_ITokenProviderSession.htm">
+          <HelpTOCNode Title="LoginAsync Method " Url="html/M_Aras_IOM_OAuth_ITokenProviderSession_LoginAsync.htm" />
+          <HelpTOCNode Title="LogoutAsync Method " Url="html/M_Aras_IOM_OAuth_ITokenProviderSession_LogoutAsync.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="8c3fcd04-becc-43a9-9c03-5ee0c1d2f1b7" Title="JwtBearerClientAssertionProvider Class" Url="html/T_Aras_IOM_OAuth_JwtBearerClientAssertionProvider.htm">
+        <HelpTOCNode Title="JwtBearerClientAssertionProvider Constructor " Url="html/M_Aras_IOM_OAuth_JwtBearerClientAssertionProvider__ctor.htm" />
+        <HelpTOCNode Id="728bc993-ea5d-4088-b441-7fd0d798ced4" Title="JwtBearerClientAssertionProvider Methods" Url="html/Methods_T_Aras_IOM_OAuth_JwtBearerClientAssertionProvider.htm">
+          <HelpTOCNode Title="GetClientAssertionAsync Method " Url="html/M_Aras_IOM_OAuth_JwtBearerClientAssertionProvider_GetClientAssertionAsync.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="870231ff-9a10-4750-9182-388f30fafff5" Title="JwtBearerClientAssertionProviderOptions Class" Url="html/T_Aras_IOM_OAuth_JwtBearerClientAssertionProviderOptions.htm">
+        <HelpTOCNode Title="JwtBearerClientAssertionProviderOptions Constructor " Url="html/M_Aras_IOM_OAuth_JwtBearerClientAssertionProviderOptions__ctor.htm" />
+        <HelpTOCNode Id="c2c66fa2-0f96-44b1-a8d6-fda986be56fe" Title="JwtBearerClientAssertionProviderOptions Properties" Url="html/Properties_T_Aras_IOM_OAuth_JwtBearerClientAssertionProviderOptions.htm">
+          <HelpTOCNode Title="AssertionTokenLifetime Property " Url="html/P_Aras_IOM_OAuth_JwtBearerClientAssertionProviderOptions_AssertionTokenLifetime.htm" />
+          <HelpTOCNode Title="Audience Property " Url="html/P_Aras_IOM_OAuth_JwtBearerClientAssertionProviderOptions_Audience.htm" />
+          <HelpTOCNode Title="Certificate Property " Url="html/P_Aras_IOM_OAuth_JwtBearerClientAssertionProviderOptions_Certificate.htm" />
+          <HelpTOCNode Title="ClientId Property " Url="html/P_Aras_IOM_OAuth_JwtBearerClientAssertionProviderOptions_ClientId.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="b16434ca-fab6-4534-8e8e-f39a7149c7dd" Title="NavigationOptions Class" Url="html/T_Aras_IOM_OAuth_NavigationOptions.htm">
+        <HelpTOCNode Title="NavigationOptions Constructor " Url="html/M_Aras_IOM_OAuth_NavigationOptions__ctor.htm" />
+        <HelpTOCNode Id="6e34baa4-2f57-41f3-ae79-28d74d48c4b8" Title="NavigationOptions Properties" Url="html/Properties_T_Aras_IOM_OAuth_NavigationOptions.htm">
+          <HelpTOCNode Title="CancellationToken Property " Url="html/P_Aras_IOM_OAuth_NavigationOptions_CancellationToken.htm" />
+          <HelpTOCNode Title="EndUrl Property " Url="html/P_Aras_IOM_OAuth_NavigationOptions_EndUrl.htm" />
+          <HelpTOCNode Title="ResponseMode Property " Url="html/P_Aras_IOM_OAuth_NavigationOptions_ResponseMode.htm" />
+          <HelpTOCNode Title="StartUrl Property " Url="html/P_Aras_IOM_OAuth_NavigationOptions_StartUrl.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="2bea64c0-f780-40f1-ace6-e494fec7a831" Title="NavigationResult Class" Url="html/T_Aras_IOM_OAuth_NavigationResult.htm">
+        <HelpTOCNode Id="9ca6043e-af12-4fa1-b5d9-9a23e4f17949" Title="NavigationResult Constructor " Url="html/Overload_Aras_IOM_OAuth_NavigationResult__ctor.htm">
+          <HelpTOCNode Title="NavigationResult Constructor " Url="html/M_Aras_IOM_OAuth_NavigationResult__ctor.htm" />
+          <HelpTOCNode Title="NavigationResult Constructor (NameValueCollection)" Url="html/M_Aras_IOM_OAuth_NavigationResult__ctor_1.htm" />
+        </HelpTOCNode>
+        <HelpTOCNode Id="2f0af25a-5e46-4bbf-80cc-6592c2a1fae1" Title="NavigationResult Properties" Url="html/Properties_T_Aras_IOM_OAuth_NavigationResult.htm">
+          <HelpTOCNode Title="Parameters Property " Url="html/P_Aras_IOM_OAuth_NavigationResult_Parameters.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="42596bb9-bebd-4ede-a24b-2ef631e49021" Title="PasswordTokenProvider Class" Url="html/T_Aras_IOM_OAuth_PasswordTokenProvider.htm">
+        <HelpTOCNode Title="PasswordTokenProvider Constructor " Url="html/M_Aras_IOM_OAuth_PasswordTokenProvider__ctor.htm" />
+        <HelpTOCNode Id="e6a37975-b4ae-4f9d-b33d-f732850eaa06" Title="PasswordTokenProvider Methods" Url="html/Methods_T_Aras_IOM_OAuth_PasswordTokenProvider.htm">
+          <HelpTOCNode Title="GetAccessTokenAsync Method " Url="html/M_Aras_IOM_OAuth_PasswordTokenProvider_GetAccessTokenAsync.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="4adec803-8517-4946-8cb2-4ea15b255ac4" Title="PasswordTokenProviderOptions Class" Url="html/T_Aras_IOM_OAuth_PasswordTokenProviderOptions.htm">
+        <HelpTOCNode Title="PasswordTokenProviderOptions Constructor " Url="html/M_Aras_IOM_OAuth_PasswordTokenProviderOptions__ctor.htm" />
+        <HelpTOCNode Id="f65e0e71-39ca-4694-bcf7-9da125f4e566" Title="PasswordTokenProviderOptions Properties" Url="html/Properties_T_Aras_IOM_OAuth_PasswordTokenProviderOptions.htm">
+          <HelpTOCNode Title="ClientId Property " Url="html/P_Aras_IOM_OAuth_PasswordTokenProviderOptions_ClientId.htm" />
+          <HelpTOCNode Title="Database Property " Url="html/P_Aras_IOM_OAuth_PasswordTokenProviderOptions_Database.htm" />
+          <HelpTOCNode Title="Password Property " Url="html/P_Aras_IOM_OAuth_PasswordTokenProviderOptions_Password.htm" />
+          <HelpTOCNode Title="Scope Property " Url="html/P_Aras_IOM_OAuth_PasswordTokenProviderOptions_Scope.htm" />
+          <HelpTOCNode Title="UserName Property " Url="html/P_Aras_IOM_OAuth_PasswordTokenProviderOptions_UserName.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Title="PromptMode Enumeration" Url="html/T_Aras_IOM_OAuth_PromptMode.htm" />
+      <HelpTOCNode Id="eccd8774-5088-4fac-a940-ec6b57d3bfe5" Title="ProtocolInfo Class" Url="html/T_Aras_IOM_OAuth_ProtocolInfo.htm">
+        <HelpTOCNode Title="ProtocolInfo Constructor " Url="html/M_Aras_IOM_OAuth_ProtocolInfo__ctor.htm" />
+        <HelpTOCNode Id="974b31b8-9448-45ab-9e48-021f6de132db" Title="ProtocolInfo Properties" Url="html/Properties_T_Aras_IOM_OAuth_ProtocolInfo.htm">
+          <HelpTOCNode Title="AuthorizationHeader Property " Url="html/P_Aras_IOM_OAuth_ProtocolInfo_AuthorizationHeader.htm" />
+          <HelpTOCNode Title="ProtocolType Property " Url="html/P_Aras_IOM_OAuth_ProtocolInfo_ProtocolType.htm" />
+          <HelpTOCNode Title="UnauthorizedStatusCode Property " Url="html/P_Aras_IOM_OAuth_ProtocolInfo_UnauthorizedStatusCode.htm" />
+          <HelpTOCNode Title="WwwAuthenticateHeader Property " Url="html/P_Aras_IOM_OAuth_ProtocolInfo_WwwAuthenticateHeader.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Title="ProtocolType Enumeration" Url="html/T_Aras_IOM_OAuth_ProtocolType.htm" />
+      <HelpTOCNode Title="ResponseMode Enumeration" Url="html/T_Aras_IOM_OAuth_ResponseMode.htm" />
+      <HelpTOCNode Id="c18e9591-5955-40bd-b0b5-b8df95bb6aaa" Title="TokenProviderOptions Class" Url="html/T_Aras_IOM_OAuth_TokenProviderOptions.htm">
+        <HelpTOCNode Title="TokenProviderOptions Constructor " Url="html/M_Aras_IOM_OAuth_TokenProviderOptions__ctor.htm" />
+        <HelpTOCNode Id="e04472a8-f447-491b-86c3-f70fa321ee67" Title="TokenProviderOptions Properties" Url="html/Properties_T_Aras_IOM_OAuth_TokenProviderOptions.htm">
+          <HelpTOCNode Title="GrantType Property " Url="html/P_Aras_IOM_OAuth_TokenProviderOptions_GrantType.htm" />
+          <HelpTOCNode Title="TokenEndpoint Property " Url="html/P_Aras_IOM_OAuth_TokenProviderOptions_TokenEndpoint.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="21df3705-aa4c-4c5b-ba61-ec337a933ff3" Title="WindowsTokenProvider Class" Url="html/T_Aras_IOM_OAuth_WindowsTokenProvider.htm">
+        <HelpTOCNode Title="WindowsTokenProvider Constructor " Url="html/M_Aras_IOM_OAuth_WindowsTokenProvider__ctor.htm" />
+        <HelpTOCNode Id="91a1d60a-7bc0-4b80-8607-41e58808cde2" Title="WindowsTokenProvider Methods" Url="html/Methods_T_Aras_IOM_OAuth_WindowsTokenProvider.htm">
+          <HelpTOCNode Title="GetAccessTokenAsync Method " Url="html/M_Aras_IOM_OAuth_WindowsTokenProvider_GetAccessTokenAsync.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="67cf2e50-9ae0-4c19-b9f7-69fbc3438936" Title="WindowsTokenProviderOptions Class" Url="html/T_Aras_IOM_OAuth_WindowsTokenProviderOptions.htm">
+        <HelpTOCNode Title="WindowsTokenProviderOptions Constructor " Url="html/M_Aras_IOM_OAuth_WindowsTokenProviderOptions__ctor.htm" />
+        <HelpTOCNode Id="46bc10ed-c6e2-42e6-827a-1b035621ff7f" Title="WindowsTokenProviderOptions Properties" Url="html/Properties_T_Aras_IOM_OAuth_WindowsTokenProviderOptions.htm">
+          <HelpTOCNode Title="AuthenticationType Property " Url="html/P_Aras_IOM_OAuth_WindowsTokenProviderOptions_AuthenticationType.htm" />
+          <HelpTOCNode Title="ClientId Property " Url="html/P_Aras_IOM_OAuth_WindowsTokenProviderOptions_ClientId.htm" />
+          <HelpTOCNode Title="Database Property " Url="html/P_Aras_IOM_OAuth_WindowsTokenProviderOptions_Database.htm" />
+          <HelpTOCNode Title="DiscoveryDocument Property " Url="html/P_Aras_IOM_OAuth_WindowsTokenProviderOptions_DiscoveryDocument.htm" />
+          <HelpTOCNode Title="MaxRedirectsCount Property " Url="html/P_Aras_IOM_OAuth_WindowsTokenProviderOptions_MaxRedirectsCount.htm" />
+          <HelpTOCNode Title="RedirectUri Property " Url="html/P_Aras_IOM_OAuth_WindowsTokenProviderOptions_RedirectUri.htm" />
+          <HelpTOCNode Title="Scope Property " Url="html/P_Aras_IOM_OAuth_WindowsTokenProviderOptions_Scope.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="11b6b7a5-6b85-423e-88ae-3a9e58df6c31" Title="Aras.IOME" Url="html/N_Aras_IOME.htm">
+      <HelpTOCNode Id="bd380c2b-c971-444e-a971-d43b46a6135c" Title="CheckinCompletedEventArgs Class" Url="html/T_Aras_IOME_CheckinCompletedEventArgs.htm">
+        <HelpTOCNode Id="76541b76-4827-4576-9cef-971e75d0e058" Title="CheckinCompletedEventArgs Properties" Url="html/Properties_T_Aras_IOME_CheckinCompletedEventArgs.htm">
+          <HelpTOCNode Title="Result Property " Url="html/P_Aras_IOME_CheckinCompletedEventArgs_Result.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Title="CheckinCompletedEventHandler Delegate" Url="html/T_Aras_IOME_CheckinCompletedEventHandler.htm" />
+      <HelpTOCNode Id="27e88f78-0bfa-4092-a220-b73d3bee1757" Title="CheckinManager Class" Url="html/T_Aras_IOME_CheckinManager.htm">
+        <HelpTOCNode Id="def3b4cb-9b18-427e-b843-70bb8a117b1a" Title="CheckinManager Properties" Url="html/Properties_T_Aras_IOME_CheckinManager.htm">
+          <HelpTOCNode Title="Flags Property " Url="html/P_Aras_IOME_CheckinManager_Flags.htm" />
+        </HelpTOCNode>
+        <HelpTOCNode Id="4ec3c1bc-9400-4f05-9013-dfa2d6c48dd5" Title="CheckinManager Methods" Url="html/Methods_T_Aras_IOME_CheckinManager.htm">
+          <HelpTOCNode Title="CheckForConflicts Method " Url="html/M_Aras_IOME_CheckinManager_CheckForConflicts.htm" />
+          <HelpTOCNode Title="Checkin Method " Url="html/M_Aras_IOME_CheckinManager_Checkin.htm" />
+          <HelpTOCNode Title="CheckinAsync Method " Url="html/M_Aras_IOME_CheckinManager_CheckinAsync.htm" />
+          <HelpTOCNode Title="CheckinCancelAsync Method " Url="html/M_Aras_IOME_CheckinManager_CheckinCancelAsync.htm" />
+          <HelpTOCNode Title="CheckinPauseAsync Method " Url="html/M_Aras_IOME_CheckinManager_CheckinPauseAsync.htm" />
+          <HelpTOCNode Title="CheckinResumeAsync Method " Url="html/M_Aras_IOME_CheckinManager_CheckinResumeAsync.htm" />
+          <HelpTOCNode Title="Dispose Method " Url="html/M_Aras_IOME_CheckinManager_Dispose.htm" />
+          <HelpTOCNode Title="GetConflictDetectionRuleFactory Method " Url="html/M_Aras_IOME_CheckinManager_GetConflictDetectionRuleFactory.htm" />
+        </HelpTOCNode>
+        <HelpTOCNode Id="7935b9d8-e73d-4149-a0ef-b1b0353056f4" Title="CheckinManager Events" Url="html/Events_T_Aras_IOME_CheckinManager.htm">
+          <HelpTOCNode Title="CheckinCompleted Event" Url="html/E_Aras_IOME_CheckinManager_CheckinCompleted.htm" />
+          <HelpTOCNode Title="CheckinProgressChanged Event" Url="html/E_Aras_IOME_CheckinManager_CheckinProgressChanged.htm" />
+          <HelpTOCNode Title="UploadFileCompleted Event" Url="html/E_Aras_IOME_CheckinManager_UploadFileCompleted.htm" />
+          <HelpTOCNode Title="UploadFilesCompleted Event" Url="html/E_Aras_IOME_CheckinManager_UploadFilesCompleted.htm" />
+          <HelpTOCNode Title="UploadFilesProgressChanged Event" Url="html/E_Aras_IOME_CheckinManager_UploadFilesProgressChanged.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Title="CheckinManagerFlags Enumeration" Url="html/T_Aras_IOME_CheckinManagerFlags.htm" />
+      <HelpTOCNode Id="16ecf760-3178-46ba-888b-868628b891d6" Title="CheckinProgressChangedEventArgs Class" Url="html/T_Aras_IOME_CheckinProgressChangedEventArgs.htm">
+        <HelpTOCNode Title="CheckinProgressChangedEventArgs Properties" Url="html/Properties_T_Aras_IOME_CheckinProgressChangedEventArgs.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Title="CheckinProgressChangedEventHandler Delegate" Url="html/T_Aras_IOME_CheckinProgressChangedEventHandler.htm" />
+      <HelpTOCNode Id="95d4a5ec-4f3d-4e68-8f2a-893c2e85628f" Title="CheckoutManager Class" Url="html/T_Aras_IOME_CheckoutManager.htm">
+        <HelpTOCNode Id="66300127-3118-4873-ba0c-7ce5bc7b6259" Title="CheckoutManager Constructor " Url="html/Overload_Aras_IOME_CheckoutManager__ctor.htm">
+          <HelpTOCNode Title="CheckoutManager Constructor (Item)" Url="html/M_Aras_IOME_CheckoutManager__ctor.htm" />
+          <HelpTOCNode Title="CheckoutManager Constructor (Item, CheckoutManagerFlags)" Url="html/M_Aras_IOME_CheckoutManager__ctor_1.htm" />
+        </HelpTOCNode>
+        <HelpTOCNode Id="cd0a73c4-4e9f-4e88-83aa-bf08212cc58b" Title="CheckoutManager Properties" Url="html/Properties_T_Aras_IOME_CheckoutManager.htm">
+          <HelpTOCNode Title="Flags Property " Url="html/P_Aras_IOME_CheckoutManager_Flags.htm" />
+        </HelpTOCNode>
+        <HelpTOCNode Id="830bc130-d801-4d12-bba9-e7c6e71a158d" Title="CheckoutManager Methods" Url="html/Methods_T_Aras_IOME_CheckoutManager.htm">
+          <HelpTOCNode Title="Dispose Method " Url="html/M_Aras_IOME_CheckoutManager_Dispose.htm" />
+          <HelpTOCNode Title="DownloadFiles Method " Url="html/M_Aras_IOME_CheckoutManager_DownloadFiles.htm" />
+          <HelpTOCNode Title="DownloadFilesAsync Method " Url="html/M_Aras_IOME_CheckoutManager_DownloadFilesAsync.htm" />
+          <HelpTOCNode Title="DownloadFilesCancelAsync Method " Url="html/M_Aras_IOME_CheckoutManager_DownloadFilesCancelAsync.htm" />
+          <HelpTOCNode Title="DownloadFilesPauseAsync Method " Url="html/M_Aras_IOME_CheckoutManager_DownloadFilesPauseAsync.htm" />
+          <HelpTOCNode Title="DownloadFilesResumeAsync Method " Url="html/M_Aras_IOME_CheckoutManager_DownloadFilesResumeAsync.htm" />
+          <HelpTOCNode Title="Lock Method " Url="html/M_Aras_IOME_CheckoutManager_Lock.htm" />
+        </HelpTOCNode>
+        <HelpTOCNode Id="8f0ccc78-99bf-4568-b589-2c6be4089832" Title="CheckoutManager Events" Url="html/Events_T_Aras_IOME_CheckoutManager.htm">
+          <HelpTOCNode Title="DownloadFileCompleted Event" Url="html/E_Aras_IOME_CheckoutManager_DownloadFileCompleted.htm" />
+          <HelpTOCNode Title="DownloadFilesCompleted Event" Url="html/E_Aras_IOME_CheckoutManager_DownloadFilesCompleted.htm" />
+          <HelpTOCNode Title="DownloadFilesProgressChanged Event" Url="html/E_Aras_IOME_CheckoutManager_DownloadFilesProgressChanged.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Title="CheckoutManagerFlags Enumeration" Url="html/T_Aras_IOME_CheckoutManagerFlags.htm" />
+      <HelpTOCNode Id="94727a4e-fe11-42db-8c6d-1a3d37a04a19" Title="DownloadFileCompletedEventArgs Class" Url="html/T_Aras_IOME_DownloadFileCompletedEventArgs.htm">
+        <HelpTOCNode Id="a22bccae-7b2c-4fcf-a0de-1d57b1ea585f" Title="DownloadFileCompletedEventArgs Properties" Url="html/Properties_T_Aras_IOME_DownloadFileCompletedEventArgs.htm">
+          <HelpTOCNode Title="Result Property " Url="html/P_Aras_IOME_DownloadFileCompletedEventArgs_Result.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Title="DownloadFileCompletedEventHandler Delegate" Url="html/T_Aras_IOME_DownloadFileCompletedEventHandler.htm" />
+      <HelpTOCNode Id="5e9b4f8d-94ea-479b-b1aa-07eb1adae226" Title="DownloadFilesCompletedEventArgs Class" Url="html/T_Aras_IOME_DownloadFilesCompletedEventArgs.htm">
+        <HelpTOCNode Id="e87d86d3-4fc7-4fab-a2d7-a9e9e548ed08" Title="DownloadFilesCompletedEventArgs Properties" Url="html/Properties_T_Aras_IOME_DownloadFilesCompletedEventArgs.htm">
+          <HelpTOCNode Title="Result Property " Url="html/P_Aras_IOME_DownloadFilesCompletedEventArgs_Result.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Title="DownloadFilesCompletedEventHandler Delegate" Url="html/T_Aras_IOME_DownloadFilesCompletedEventHandler.htm" />
+      <HelpTOCNode Id="79bfdb7b-84a2-493a-98cf-ab1577dc2c12" Title="DownloadFilesProgressChangedEventArgs Class" Url="html/T_Aras_IOME_DownloadFilesProgressChangedEventArgs.htm">
+        <HelpTOCNode Title="DownloadFilesProgressChangedEventArgs Properties" Url="html/Properties_T_Aras_IOME_DownloadFilesProgressChangedEventArgs.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Title="DownloadFilesProgressChangedEventHandler Delegate" Url="html/T_Aras_IOME_DownloadFilesProgressChangedEventHandler.htm" />
+      <HelpTOCNode Id="5d9d26cc-3cab-4184-8c9c-8d493b6b3496" Title="DownloadResult Class" Url="html/T_Aras_IOME_DownloadResult.htm">
+        <HelpTOCNode Title="DownloadResult Constructor " Url="html/M_Aras_IOME_DownloadResult__ctor.htm" />
+        <HelpTOCNode Id="9c4a042d-dbff-4397-ac73-24fa543449eb" Title="DownloadResult Properties" Url="html/Properties_T_Aras_IOME_DownloadResult.htm">
+          <HelpTOCNode Title="Error Property " Url="html/P_Aras_IOME_DownloadResult_Error.htm" />
+          <HelpTOCNode Title="Result Property " Url="html/P_Aras_IOME_DownloadResult_Result.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="390b0875-5325-4096-bd95-7ae327a7de45" Title="IItemConfigurationBuilder Interface" Url="html/T_Aras_IOME_IItemConfigurationBuilder.htm">
+        <HelpTOCNode Id="7444430f-610b-4e1b-8c0b-9e5d46d72db5" Title="IItemConfigurationBuilder Methods" Url="html/Methods_T_Aras_IOME_IItemConfigurationBuilder.htm">
+          <HelpTOCNode Title="GetItemConfiguration Method " Url="html/M_Aras_IOME_IItemConfigurationBuilder_GetItemConfiguration.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="74cc7b57-b922-4a6f-ab7f-dc3a691ff862" Title="InvalidConflictDetectionResult Class" Url="html/T_Aras_IOME_InvalidConflictDetectionResult.htm">
+        <HelpTOCNode Id="3deb10e7-53ce-48c5-8256-c0004929b856" Title="InvalidConflictDetectionResult Constructor " Url="html/Overload_Aras_IOME_InvalidConflictDetectionResult__ctor.htm">
+          <HelpTOCNode Title="InvalidConflictDetectionResult Constructor " Url="html/M_Aras_IOME_InvalidConflictDetectionResult__ctor.htm" />
+          <HelpTOCNode Title="InvalidConflictDetectionResult Constructor (String)" Url="html/M_Aras_IOME_InvalidConflictDetectionResult__ctor_1.htm" />
+          <HelpTOCNode Title="InvalidConflictDetectionResult Constructor (String, Exception)" Url="html/M_Aras_IOME_InvalidConflictDetectionResult__ctor_2.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="b0f76225-20b6-457c-8faf-09559d5010b7" Title="ItemErrorException Class" Url="html/T_Aras_IOME_ItemErrorException.htm">
+        <HelpTOCNode Id="93d60e39-8e11-4039-be04-654aa405d304" Title="ItemErrorException Constructor " Url="html/Overload_Aras_IOME_ItemErrorException__ctor.htm">
+          <HelpTOCNode Title="ItemErrorException Constructor " Url="html/M_Aras_IOME_ItemErrorException__ctor.htm" />
+          <HelpTOCNode Title="ItemErrorException Constructor (String)" Url="html/M_Aras_IOME_ItemErrorException__ctor_2.htm" />
+          <HelpTOCNode Title="ItemErrorException Constructor (Item)" Url="html/M_Aras_IOME_ItemErrorException__ctor_1.htm" />
+          <HelpTOCNode Title="ItemErrorException Constructor (String, Exception)" Url="html/M_Aras_IOME_ItemErrorException__ctor_3.htm" />
+        </HelpTOCNode>
+        <HelpTOCNode Id="ab5ee6fa-b3e2-45dd-83f5-ff9108c04beb" Title="ItemErrorException Properties" Url="html/Properties_T_Aras_IOME_ItemErrorException.htm">
+          <HelpTOCNode Title="Error Property " Url="html/P_Aras_IOME_ItemErrorException_Error.htm" />
+        </HelpTOCNode>
+        <HelpTOCNode Id="23b6ef76-4f4e-4ff3-a871-f36abfc4305e" Title="ItemErrorException Methods" Url="html/Methods_T_Aras_IOME_ItemErrorException.htm">
+          <HelpTOCNode Title="GetObjectData Method " Url="html/M_Aras_IOME_ItemErrorException_GetObjectData.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="7af570a0-338a-493f-84e7-c6269cb33246" Title="MultiParentConfigurationBuilder Class" Url="html/T_Aras_IOME_MultiParentConfigurationBuilder.htm">
+        <HelpTOCNode Id="c2f654f9-801c-4e37-9148-90bedceac096" Title="MultiParentConfigurationBuilder Methods" Url="html/Methods_T_Aras_IOME_MultiParentConfigurationBuilder.htm">
+          <HelpTOCNode Title="addParent Method " Url="html/M_Aras_IOME_MultiParentConfigurationBuilder_addParent.htm" />
+          <HelpTOCNode Title="GetItemConfiguration Method " Url="html/M_Aras_IOME_MultiParentConfigurationBuilder_GetItemConfiguration.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="38d2684c-d47b-4819-bec0-a58d465938cf" Title="UploadFileCompletedEventArgs Class" Url="html/T_Aras_IOME_UploadFileCompletedEventArgs.htm">
+        <HelpTOCNode Id="21f14c41-a76e-4ec5-b92e-190a5ff1381a" Title="UploadFileCompletedEventArgs Properties" Url="html/Properties_T_Aras_IOME_UploadFileCompletedEventArgs.htm">
+          <HelpTOCNode Title="Result Property " Url="html/P_Aras_IOME_UploadFileCompletedEventArgs_Result.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Title="UploadFileCompletedEventHandler Delegate" Url="html/T_Aras_IOME_UploadFileCompletedEventHandler.htm" />
+      <HelpTOCNode Id="a74febf1-e088-4092-b16f-1a9e281ee359" Title="UploadFilesCompletedEventArgs Class" Url="html/T_Aras_IOME_UploadFilesCompletedEventArgs.htm">
+        <HelpTOCNode Id="088e94dc-1278-4468-93a7-92350dd5405e" Title="UploadFilesCompletedEventArgs Properties" Url="html/Properties_T_Aras_IOME_UploadFilesCompletedEventArgs.htm">
+          <HelpTOCNode Title="Result Property " Url="html/P_Aras_IOME_UploadFilesCompletedEventArgs_Result.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Title="UploadFilesCompletedEventHandler Delegate" Url="html/T_Aras_IOME_UploadFilesCompletedEventHandler.htm" />
+      <HelpTOCNode Id="19a3da46-5f4e-45e8-90f1-63ccfc566741" Title="UploadFilesProgressChangedEventArgs Class" Url="html/T_Aras_IOME_UploadFilesProgressChangedEventArgs.htm">
+        <HelpTOCNode Title="UploadFilesProgressChangedEventArgs Properties" Url="html/Properties_T_Aras_IOME_UploadFilesProgressChangedEventArgs.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Title="UploadFilesProgressChangedHandler Delegate" Url="html/T_Aras_IOME_UploadFilesProgressChangedHandler.htm" />
+      <HelpTOCNode Id="f949a0b8-658d-4132-91f7-35bb72acf8ca" Title="UploadResult Class" Url="html/T_Aras_IOME_UploadResult.htm">
+        <HelpTOCNode Title="UploadResult Constructor " Url="html/M_Aras_IOME_UploadResult__ctor.htm" />
+        <HelpTOCNode Id="2a5bee1d-17cd-45b2-ad1e-63bece7a1171" Title="UploadResult Properties" Url="html/Properties_T_Aras_IOME_UploadResult.htm">
+          <HelpTOCNode Title="Error Property " Url="html/P_Aras_IOME_UploadResult_Error.htm" />
+          <HelpTOCNode Title="Result Property " Url="html/P_Aras_IOME_UploadResult_Result.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="8bd8c27d-34cd-4e44-a42a-21250d94071d" Title="Aras.Net" Url="html/N_Aras_Net.htm">
+      <HelpTOCNode Id="30d700fc-5417-40bd-a50f-0ff0793fd22b" Title="IWindowsAuthHelperComConnectorComIncoming Interface" Url="html/T_Aras_Net_IWindowsAuthHelperComConnectorComIncoming.htm">
+        <HelpTOCNode Id="1dde5ae5-d7c2-4134-a88f-d7b8a9b9d860" Title="IWindowsAuthHelperComConnectorComIncoming Methods" Url="html/Methods_T_Aras_Net_IWindowsAuthHelperComConnectorComIncoming.htm">
+          <HelpTOCNode Title="SetDefaultCredentials Method " Url="html/M_Aras_Net_IWindowsAuthHelperComConnectorComIncoming_SetDefaultCredentials.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="59ac735b-54de-4914-8dd0-4e678bfd476f" Title="WindowsAuthHelperComConnector Class" Url="html/T_Aras_Net_WindowsAuthHelperComConnector.htm">
+        <HelpTOCNode Id="263af078-87f9-4386-b576-d32a643496a1" Title="WindowsAuthHelperComConnector Methods" Url="html/Methods_T_Aras_Net_WindowsAuthHelperComConnector.htm">
+          <HelpTOCNode Title="SetDefaultCredentials Method " Url="html/M_Aras_Net_WindowsAuthHelperComConnector_SetDefaultCredentials.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+  </HelpTOCNode>
+</HelpTOC>
