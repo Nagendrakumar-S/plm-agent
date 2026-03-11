@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta http-equiv="X-UA-Compatible" content="IE=edge"/><title>Custom Web Components · Aras Innovator Client Documentation</title><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="generator" content="Docusaurus"/><meta name="description" content="A [Web Component](https://developer.mozilla.org/en-US/docs/Web/API/Web_components) is a native feature of the browser that allows you to create reusable custom elements."/><meta name="docsearch:language" content="en"/><meta property="og:title" content="Custom Web Components · Aras Innovator Client Documentation"/><meta property="og:type" content="website"/><meta property="og:url" content="https://www.aras.com..\..\../index.html"/><meta property="og:description" content="A [Web Component](https://developer.mozilla.org/en-US/docs/Web/API/Web_components) is a native feature of the browser that allows you to create reusable custom elements."/><meta property="og:image" content="https://www.aras.com..\..\../img/undraw_online.svg"/><meta name="twitter:card" content="summary"/><meta name="twitter:image" content="https://www.aras.com..\..\../img/undraw_tweetstorm.svg"/><link rel="shortcut icon" href="..\..\../img/favicon.ico"/><link rel="stylesheet" href="..\..\../css/code.css"/><script type="text/javascript" src="..\..\../js/lunr.min.js"></script><script type="text/javascript" src="..\..\../js/autocomplete.min.js"></script><script type="text/javascript" src="..\..\../js/search.js"></script><script src="..\..\../js/scrollSpy.js"></script><link rel="stylesheet" href="..\..\../css/main.css"/><script src="..\..\../js/codetabs.js"></script></head><body class="sideNavVisible separateOnPageNav"><div class="fixedHeaderContainer"><div class="headerWrapper wrapper"><header><a href="..\..\../en"><img class="logo" src="..\..\../img/favicon.ico" alt="Aras Innovator Client Documentation"/></a><div class="navigationWrapper navigationSlider"><nav class="slidingNav"><ul class="nav-site nav-site-internal"><li class=""><a href="..\..\../docs/en/index.html" target="_self">Docs</a></li><span><li><a id="languages-menu" href="#"><img class="languages-icon" src="..\..\../img/language.svg" alt="Languages icon"/>English</a><div id="languages-dropdown" class="hide"><ul id="languages-dropdown-items"><li><a href="..\..\../docs/ja/API/webcomponents.html">日本語</a></li></ul></div></li><script>
+        const languagesMenuItem = document.getElementById("languages-menu");
+        const languagesDropDown = document.getElementById("languages-dropdown");
+        languagesMenuItem.addEventListener("click", function(event) {
+          event.preventDefault();
+
+          if (languagesDropDown.className == "hide") {
+            languagesDropDown.className = "visible";
+          } else {
+            languagesDropDown.className = "hide";
+          }
+        });
+      </script></span></ul></nav></div></header></div></div><div class="navPusher"><div class="docMainWrapper wrapper"><div class="container mainContainer docsContainer"><div class="wrapper"><div class="post"><header class="postHeader"><h1 id="__docusaurus" class="postHeaderTitle">Custom Web Components</h1></header><article><div><span><p>A <a href="https://developer.mozilla.org/en-US/docs/Web/API/Web_components">Web Component</a> is a native feature of the browser that allows you to create reusable custom elements.
+It consists of three main technologies:</p>
+<ul>
+<li><strong>Custom Elements</strong> - Allow you to define your own custom elements (HTML elements) and their behavior.</li>
+<li><strong>Shadow DOM</strong> - A set of JavaScript APIs for attaching an encapsulated &quot;shadow&quot; DOM tree to an element, which is rendered separately from the main document DOM.</li>
+<li><strong>HTML Templates</strong> - The template and slot elements enable you to write markup templates that are not displayed in the rendered page.</li>
+</ul>
+<p>Aras Controls are based on Web Components and use the <a href="https://lit.dev/docs/api/ReactiveElement/"><code>ReactiveElement</code> class</a> for lifecycle management, rendering, and attribute synchronization.
+Each Web Component should prepare a public API for interaction, meaning attributes/properties are part of the read/write public API, and <a href="https://developer.mozilla.org/en-US/docs/Web/API/CustomEvent">Custom Events</a> serve as the interface for an event-based system. Web Components must be based on state rendering, meaning DOM changes should be related to the state.</p>
+<p>The Aras library contains two base classes to help create own custom elements: <strong><code>ArasHTMLElement</code></strong> and <strong><code>ArasFormHTMLElement</code></strong>. <code>ArasFormHTMLElement</code> is used for special form-specific elements that must have focus elements and different states (such as readonly, disabled, required, etc.), which are beneficial for components used in forms.
+ArasHTMLElement is used for other cases.</p>
+<p>The base class provides an immutable <code>state</code> object that can be utilized for private component state and can be modified through the public method <code>.setState</code>, which triggers a render. Additionally, other public attributes/properties can be defined by the decorators from the <code>lit</code> library, which supports specific types or/and synchronizes with attributes.</p>
+<p>Here is an example of a Counter Web Component that contains a simple button and a counter, which increments by 1 each time you click the button.</p>
+<pre><code class="hljs css language-TypeScript"><span class="hljs-keyword">import</span> { ArasHTMLElement } <span class="hljs-keyword">from</span> <span class="hljs-string">'components'</span>
+<span class="hljs-keyword">import</span> { wire } <span class="hljs-keyword">from</span> <span class="hljs-string">'hyperhtml'</span>;
+<span class="hljs-keyword">import</span> { property } <span class="hljs-keyword">from</span> <span class="hljs-string">'@lit/reactive-element/decorators'</span>;
+
+<span class="hljs-keyword">class</span> Counter <span class="hljs-keyword">extends</span> ArasHTMLElement {
+    <span class="hljs-meta">@property</span>({ <span class="hljs-keyword">type</span>: <span class="hljs-built_in">Number</span>, reflect: <span class="hljs-literal">true</span> })
+    accessor count: <span class="hljs-built_in">number</span> = <span class="hljs-number">0</span>
+
+    <span class="hljs-keyword">protected</span> override renderHtml() {
+        <span class="hljs-keyword">return</span> wire(<span class="hljs-keyword">this</span>, <span class="hljs-string">'html:content'</span>)<span class="hljs-string">`&lt;aras-button onclick="<span class="hljs-subst">${<span class="hljs-keyword">this</span>.#clickHandler}</span>"&gt;Click <span class="hljs-subst">${<span class="hljs-keyword">this</span>.count}</span>&lt;/aras-button&gt;`</span>;
+    }
+
+    #clickHandler = <span class="hljs-function"><span class="hljs-params">()</span> =&gt;</span> {
+        <span class="hljs-keyword">this</span>.count++
+    }
+}
+<span class="hljs-built_in">window</span>.customElements.define(<span class="hljs-string">'my-counter'</span>, Counter);
+</code></pre>
+<p>After defining your own web component, you can use it anywhere with a custom tag.</p>
+<pre><code class="hljs css language-HTML">
+<span class="hljs-tag">&lt;<span class="hljs-name">my-counter</span> <span class="hljs-attr">count</span>=<span class="hljs-string">"5"</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">my-counter</span>&gt;</span>
+</code></pre>
+</span></div></article></div><div class="docs-prevnext"></div></div></div><nav class="onPageNav"></nav></div><footer class="nav-footer" id="footer"><section class="sitemap"><a href="..\..\../index.html" class="nav-home"><img src="..\..\../img/favicon.ico" alt="Aras Innovator Client Documentation" width="66" height="58"/></a></section><section class="copyright">© 2000-2025 Aras Corporation. All rights reserved.</section></footer></div></body></html>
